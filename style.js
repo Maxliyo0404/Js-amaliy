@@ -1208,5 +1208,11 @@ let numbers = [
   [7, 40, 3]
 ]
 let number = numbers.flat();
-console.log(number);
+for(let i = 0; i < number.length; i++){
+  if (number[i] >= 10)  {
+  console.log(number[i]);
+}
+}
+
+
 
