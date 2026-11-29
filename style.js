@@ -1155,3 +1155,7 @@
 // let activite = users.filter(users => users.status === "active");
 // console.log(activite);
 
+// 9.
+// let names = ["ali", "vali", "sardor", "madina"];
+// let nameUp = names.map(name => name.toUpperCase());
+// console.log(nameUp);
