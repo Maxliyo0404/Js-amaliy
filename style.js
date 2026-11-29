@@ -1187,12 +1187,16 @@
 
 //12.
 let products = [
-  {name: "Mouse", price: 500000},
+  {name: "Mouse", price: 50000},
   {name: "Keyboard", price: 150000},
   {name: "Board", price: 120000}
-]let sum = 0;
+]
+let sum = 0;
 for(let i = 0; i < products.length; i++){
- if (products[i] >= 100000) {
+ if (products[i].price >= 100000) {
+  console.log(products[i]);
+  
   sum += products[i].price
  }
 }
+console.log(sum);
