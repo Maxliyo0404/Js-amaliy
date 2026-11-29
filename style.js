@@ -1231,8 +1231,8 @@
 //15.
 let products = [
   {name: "Laptop", price: 800000, stock:5},
-  {name: "Phone", price: 800000, stock:5},
-  {name: "Laptop", price: 800000, stock:5},
+  {name: "Phone", price: 500000, },
+  {name: "Camera", price: 400000, }
 ]
 
 
