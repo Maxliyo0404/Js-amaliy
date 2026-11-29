@@ -1185,3 +1185,11 @@
 //  console.log(students[i].name);
 // }
 
+//12.
+let products = [
+  {name: "Mouse", price: 50000},
+  {name: "Keyboard", price: 15000}
+]
+for(let i = 0; i < products.length; i++){
+  
+}
