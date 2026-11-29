@@ -1176,12 +1176,12 @@
 //  console.log(sum);
 
 // 11.
-let students = [
-{name: "Ali", score: 75},
-{name: "Vali", score: 95}
-]
-students.sort((a, b)=> b.score - a.score);
-for(let i = 0; i < students.length; i++){
- console.log(students[i].name);
-}
+// let students = [
+// {name: "Ali", score: 75},
+// {name: "Vali", score: 95}
+// ]
+// students.sort((a, b)=> b.score - a.score);
+// for(let i = 0; i < students.length; i++){
+//  console.log(students[i].name);
+// }
 
