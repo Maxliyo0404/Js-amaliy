@@ -1215,4 +1215,6 @@
 // }
 
 
-
+//14.
+let fruits = ['apple', 'orange','banana', 'apple', 'banana', 'apple'
+]
