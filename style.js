@@ -1147,3 +1147,11 @@
 // skills.splice(2, 2, "React","Next.js");
 // console.log(skills);
 
+// 8.
+// let users =[
+//   {name: "Ali", status:"active"},
+//   {name: "Vali", status:"inactive"}
+// ]
+// let activite = users.filter(users => users.status === "active");
+// console.log(activite);
+
