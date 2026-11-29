@@ -1216,5 +1216,8 @@
 
 
 //14.
-let fruits = ['apple', 'orange','banana', 'apple', 'banana', 'apple'
-]
+let fruits = ['apple', 'orange','banana', 'apple', 'banana', 'apple'];
+let count = {};
+for(let i = 0; i < fruits.length; i++){
+  let fruit = fruits
+}
