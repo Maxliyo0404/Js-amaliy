@@ -1231,8 +1231,19 @@
 //15.
 let products = [
   {name: "Laptop", price: 800000, stock:5},
-  {name: "Phone", price: 500000, },
-  {name: "Camera", price: 400000, }
+  {name: "Phone", price: 500000},
+  {name: "Camera", price: 400000 }
 ]
-
+let natija = [];
+let total = 0;
+for(let i = 0; i < products.length; i++){
+  if (products[i].stock > 0) {
+    let price = products[i].price * 0.9;
+    natija.push({name: products[i].name, price: price});
+    total+= price;
+  }
+}
+natija.sort((a, b)=> a.price - b.price);
+console.log(`natija :${natija}`);
+console.log(`total :${total}`);
 
