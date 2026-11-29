@@ -1187,9 +1187,12 @@
 
 //12.
 let products = [
-  {name: "Mouse", price: 50000},
-  {name: "Keyboard", price: 15000}
-]
+  {name: "Mouse", price: 500000},
+  {name: "Keyboard", price: 150000},
+  {name: "Board", price: 120000}
+]let sum = 0;
 for(let i = 0; i < products.length; i++){
-  
+ if (products[i] >= 100000) {
+  sum += products[i].price
+ }
 }
