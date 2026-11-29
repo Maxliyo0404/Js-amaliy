@@ -1131,10 +1131,13 @@
   // console.log(c <= d && d <= g);// false
   
 // 6.
-let numbers = [10, 20, 150, 40, 120, 50];
-for(let i = 0; i <= numbers.length; i++){
-  if(numbers[i] >= 100 && numbers[i] > 0){
-    console.log(`${numbers[i]}`);
+let numbers = [10, 20, 150, 40, 120, 50, -110];
+for(let i = 0; i < numbers.length; i++){
+  if(numbers[i] >= 100){
+    if (numbers[i] > 0) {
+          console.log(`${numbers[i]}`);
+    }
+
     
   }
 }
