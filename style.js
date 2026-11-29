@@ -1159,3 +1159,18 @@
 // let names = ["ali", "vali", "sardor", "madina"];
 // let nameUp = names.map(name => name.toUpperCase());
 // console.log(nameUp);
+
+// 10.
+// let numbers = [12, 15, 20, 33, 40, 55, 60];
+// let sum = 0;
+// for(let i = 0; i < numbers.length; i++){
+ 
+//   if (numbers[i] % 2 === 0) {
+//     console.log(`Juft sonlar: ${numbers[i]}`);
+    
+//      sum += numbers[i];
+    
+//   }
+   
+// }
+//  console.log(sum);
