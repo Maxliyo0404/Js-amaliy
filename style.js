@@ -1200,3 +1200,13 @@
 //  }
 // }
 // console.log(sum);
+
+//13.
+let numbers = [
+  [2, 15, 8],
+  [20, 5, 30],
+  [7, 40, 3]
+]
+let number = numbers.flat();
+console.log(number);
+
