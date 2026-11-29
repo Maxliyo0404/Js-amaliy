@@ -1210,7 +1210,7 @@ let numbers = [
 let number = numbers.flat();
 for(let i = 0; i < number.length; i++){
   if (number[i] >= 10)  {
-  console.log(number[i]);
+  console.log(` 10 dan katta sonlar :${number[i]}`);
 }
 }
 
