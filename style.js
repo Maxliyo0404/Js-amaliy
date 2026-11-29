@@ -1117,3 +1117,16 @@
   //    console.log(` id:${ users[i].id} ${users[i].name} ${users[i].age} yosh.`);
   //   }
   //   }
+
+  // let A = 4;
+  // console.log(`${A > 0}, musbat` ); //true
+  
+  // console.log( `${A % 2 === 0} juft son`); //true
+  // let a = 4;
+  // let b = 6;
+  // console.log( a > 2 && b <= 3); //false
+  // let c = 5;
+  // let d = 3;
+  // let g = 8;
+  // console.log(c <= d && d <= g);// false
+  
