@@ -1143,5 +1143,7 @@
 // }
 
 //7.
-let skills = ["HTML", "CSS", "JavaScript", "Bootstrap", "Git"];
+// let skills = ["HTML", "CSS", "JavaScript", "Bootstrap", "Git"];
+// skills.splice(2, 2, "React","Next.js");
+// console.log(skills);
 
