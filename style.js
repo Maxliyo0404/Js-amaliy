@@ -1247,7 +1247,7 @@
 // console.log(`natija :${natija}`);
 // console.log(`total :${total}`);
 
-let sayt = "https://abdulazizprogrammer-standard.notion.site/FRONT-END-STANDARD-PLAN-09b90d40ddc14395a505b3c19b9ee766";
-let b = sayt.split("-");
-b[4] = b[4].split("").reverse().join("");
-console.log(b[4]);
+// let sayt = "https://abdulazizprogrammer-standard.notion.site/FRONT-END-STANDARD-PLAN-09b90d40ddc14395a505b3c19b9ee766";
+// let b = sayt.split("-");
+// b[4] = b[4].split("").reverse().join("");
+// console.log(b[4]);
