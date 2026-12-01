@@ -1389,4 +1389,6 @@ if (son < 3) {
   
 } else if(son > 3) {
    console.log(`${ism}: Ism qabul qilindi`);
+}else{
+    console.log(`${ism}: `)
 }
