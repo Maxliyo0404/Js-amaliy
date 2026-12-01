@@ -1320,5 +1320,5 @@
 
 
 // 11-masala
-let text = "I am learning Javascript";
-console.log(text.length);
+// let text = "I am learning Javascript";
+// console.log(text.length);
