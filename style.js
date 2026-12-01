@@ -1251,3 +1251,11 @@
 // let b = sayt.split("-");
 // b[4] = b[4].split("").reverse().join("");
 // console.log(b[4]);
+
+
+//STRING Masalalari
+
+// 1-masala
+
+let text = "javascript programming";
+console.log();
