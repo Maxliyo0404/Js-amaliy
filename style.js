@@ -1260,7 +1260,13 @@
 // let text = "javascript programming";
 // console.log(text.toLocaleUpperCase());
 
-// 2-masala
+// // 2-masala
 
-let text = "HELLO WORLD";
-console.log(text.toLocaleLowerCase());
+// let text = "HELLO WORLD";
+// console.log(text.toLocaleLowerCase());
+
+// // 3-masala
+
+let firstName = "Ali";
+let lastname = "Valiyev";
+let b = 
