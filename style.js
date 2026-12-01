@@ -1329,3 +1329,16 @@
 // let text = "Hello";
 // let name = text.split("").reverse().join("");
 // console.log(name);
+
+
+// 13-masala
+// let text = "javascript is very interexting";
+// let name =text[0].toLocaleUpperCase() + text.slice(1);
+// console.log(name);
+
+
+// 14-masala
+let email = "student@gmail.com";
+console.log(email.slice(0, 7));
+
+
