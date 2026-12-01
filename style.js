@@ -1356,6 +1356,6 @@
 
 
 // 17-masala
-let text = "frontend is good, frontend easy";
-let name = text.replaceAll("frontend", "developer");
-console.log(name);
+// let text = "frontend is good, frontend easy";
+// let name = text.replaceAll("frontend", "developer");
+// console.log(name);
