@@ -1258,4 +1258,4 @@
 // 1-masala
 
 let text = "javascript programming";
-console.log();
+console.log(text.toLocaleUpperCase());
