@@ -1273,7 +1273,15 @@
 // console.log(user);
  
 // // 4-masala
+
 // let text = " Frontend Developer ";
 // console.log(text.length);
 // let joy = text.trim();
 // console.log(joy.length);
+
+
+// 5-masala
+let text = "Javascript";
+let chap = text.at(0);
+let ong = text.at(-1);
+console.log(`${chap}${ong}`);
