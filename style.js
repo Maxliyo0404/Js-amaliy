@@ -1269,6 +1269,6 @@
 
 let firstName = "Ali";
 let lastname = "Valiyev";
-let user = firstName.concat(lastname);
+let user = `${firstName} ${lastname}`;
 console.log(user);
  
