@@ -1263,4 +1263,4 @@
 // 2-masala
 
 let text = "HELLO WORLD";
-console.log();
+console.log(text.toLocaleLowerCase());
