@@ -1273,6 +1273,7 @@
 // console.log(user);
  
 // // 4-masala
-let text = "Frontend Developer";
-let joy = text.trim().length;
-console.log(joy);
+let text = " Frontend Developer ";
+console.log(text.length);
+let joy = text.trim();
+console.log(joy.length);
