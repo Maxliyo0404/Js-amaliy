@@ -1267,8 +1267,8 @@
 
 // // 3-masala
 
-let firstName = "Ali";
-let lastname = "Valiyev";
-let user = `${firstName} ${lastname}`;
-console.log(user);
+// let firstName = "Ali";
+// let lastname = "Valiyev";
+// let user = `${firstName} ${lastname}`;
+// console.log(user);
  
