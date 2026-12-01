@@ -1367,3 +1367,14 @@
 // let plaindrom = text === name;
 // console.log(plaindrom);
 
+
+// 19-masala
+// let text = "I am learning JavaScript programming";
+// let soz = text.split(" ");
+// let uzun = soz[0];
+// for(let i = 1; i < soz.length; i++){
+//   if (soz[i].length > uzun.length) {
+//     uzun = soz[i]
+//   }
+// }
+// console.log(uzun);
