@@ -1338,7 +1338,13 @@
 
 
 // 14-masala
-let email = "student@gmail.com";
-console.log(email.slice(0, 7));
+// let email = "student@gmail.com";
+// console.log(email.slice(0, 7));
 
 
+
+// 15-masala
+// let text = "javascript programming";
+// let name = text.split("a").length-1;
+//   console.log(name);
+  
