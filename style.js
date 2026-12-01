@@ -1269,4 +1269,6 @@
 
 let firstName = "Ali";
 let lastname = "Valiyev";
-let user = firstName.concat(lastname); 
+let user = firstName.concat(lastname);
+console.log(user);
+ 
