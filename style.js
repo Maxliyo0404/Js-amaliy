@@ -1274,4 +1274,5 @@
  
 // // 4-masala
 let text = "Frontend Developer";
-console.log(text.trim());
+let joy = text.trim().length;
+console.log(joy);
