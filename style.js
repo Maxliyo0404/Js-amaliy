@@ -1317,3 +1317,8 @@
 // let text = "  Hello Word  ";
 // console.log(text.length);
 // console.log(text.trim().length);
+
+
+// 11-masala
+let text = "I am learning Javascript";
+console.log(text.length);
