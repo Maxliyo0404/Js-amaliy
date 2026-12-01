@@ -1382,13 +1382,10 @@
 
 
 // 20-masala
-let ism = "Ali";
-let son = 2;
-if (son < 3) {
-  console.log(`${ism}: Ism juda qisqa`);
+// let ism = "Ali";
+// if (ism.length < 3) {
+//   console.log(`${ism} : Ism juda qisqa`);
   
-} else if(son > 3) {
-   console.log(`${ism}: Ism qabul qilindi`);
-}else{
-    console.log(`${ism}: `)
-}
+// }else{
+//     console.log(`${ism} : Ism qabul qilindi`)
+// }
