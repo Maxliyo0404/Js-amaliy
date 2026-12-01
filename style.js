@@ -1301,6 +1301,6 @@
 
 
 // 8-masala
-let text = "Developer";
-let name = text.slice(-4);
-console.log(name);
+// let text = "Developer";
+// let name = text.slice(-4);
+// console.log(name);
