@@ -1259,3 +1259,8 @@
 
 // let text = "javascript programming";
 // console.log(text.toLocaleUpperCase());
+
+// 2-masala
+
+let text = "HELLO WORLD";
+console.log();
