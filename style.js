@@ -1378,3 +1378,15 @@
 //   }
 // }
 // console.log(uzun);
+
+
+
+// 20-masala
+let ism = "Ali";
+let son = 2;
+if (son < 3) {
+  console.log(`${ism}: Ism juda qisqa`);
+  
+} else if(son > 3) {
+   console.log(`${ism}: Ism qabul qilindi`);
+}
