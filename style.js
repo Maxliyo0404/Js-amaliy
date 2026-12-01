@@ -1304,3 +1304,9 @@
 // let text = "Developer";
 // let name = text.slice(-4);
 // console.log(name);
+
+
+// 9-masala
+let text ="I love Javascript programming";
+let name = text.includes("Javascript");
+console.log(name);
