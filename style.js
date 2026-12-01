@@ -1294,6 +1294,12 @@
 
 
 // 7-masala
-let text = "Programming";
-let name = text.slice(0, 5);
-console.log(name);
+// let text = "Programming";
+// let name = text.slice(0, 5);
+// console.log(name);
+
+
+
+// 8-masala
+let text = "Developer";
+let name 
