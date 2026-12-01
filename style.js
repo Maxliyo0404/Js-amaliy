@@ -1314,6 +1314,6 @@
 
 
 // 10-masala
-let text = "  Hello Word  ";
-console.log(text.length);
-console.log(text.trim().length);
+// let text = "  Hello Word  ";
+// console.log(text.length);
+// console.log(text.trim().length);
