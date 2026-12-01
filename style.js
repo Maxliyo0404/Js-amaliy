@@ -1257,5 +1257,5 @@
 
 // 1-masala
 
-let text = "javascript programming";
-console.log(text.toLocaleUpperCase());
+// let text = "javascript programming";
+// console.log(text.toLocaleUpperCase());
