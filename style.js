@@ -1281,7 +1281,7 @@
 
 
 // 5-masala
-let text = "Javascript";
-let chap = text.at(0);
-let ong = text.at(-1);
-console.log(`${chap}${ong}`);
+// let text = "Javascript";
+// let chap = text.at(0);
+// let ong = text.at(-1);
+// console.log(`${chap}${ong}`);
