@@ -1285,3 +1285,8 @@
 // let chap = text.at(0);
 // let ong = text.at(-1);
 // console.log(`${chap}${ong}`);
+
+
+// 6-masala
+let text ="javascript";
+console.log(text.replaceAll(a, "@"));
