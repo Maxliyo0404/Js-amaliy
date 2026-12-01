@@ -1359,3 +1359,9 @@
 // let text = "frontend is good, frontend easy";
 // let name = text.replaceAll("frontend", "developer");
 // console.log(name);
+
+
+// 18-masala
+let text = "level";
+let name = text.split("").reverse().join("");
+let plaindrom = text === name;
