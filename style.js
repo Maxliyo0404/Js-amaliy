@@ -1362,6 +1362,8 @@
 
 
 // 18-masala
-let text = "level";
-let name = text.split("").reverse().join("");
-let plaindrom = text === name;
+// let text = "level";
+// let name = text.split("").reverse().join("");
+// let plaindrom = text === name;
+// console.log(plaindrom);
+
