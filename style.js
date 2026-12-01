@@ -1322,3 +1322,10 @@
 // 11-masala
 // let text = "I am learning Javascript";
 // console.log(text.length);
+
+
+
+// 12-masala
+let text = "Hello";
+let name = text.split("").reverse().join("");
+console.log(name);
