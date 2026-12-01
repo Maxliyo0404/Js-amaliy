@@ -1289,5 +1289,5 @@
 
 // 6-masala
 let text ="javascript";
-let neme =text.replaceAll(a, "@");
+let name = text.replaceAll("a", "@");
 console.log(name);
