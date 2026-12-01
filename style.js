@@ -1350,6 +1350,10 @@
   
 
 // 16-masala
-let phone = "+99s901234567";
-let tel = phone.slice(-4);
-console.log(tel);
+// let phone = "+99s901234567";
+// let tel = phone.slice(-4);
+// console.log(tel);
+
+
+// 17-masala
+let text = "frontend is good, frontend easy";
