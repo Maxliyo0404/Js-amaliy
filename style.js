@@ -1307,6 +1307,13 @@
 
 
 // 9-masala
-let text ="I love Javascript programming";
-let name = text.includes("Javascript");
-console.log(name);
+// let text ="I love Javascript programming";
+// let name = text.includes("Javascript");
+// console.log(name);
+
+
+
+// 10-masala
+let text = "  Hello Word";
+console.log(text.length);
+console.log(text.trim());
