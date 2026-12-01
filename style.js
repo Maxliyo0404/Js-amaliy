@@ -1288,6 +1288,12 @@
 
 
 // 6-masala
-let text ="javascript";
-let name = text.replaceAll("a", "@");
+// let text ="javascript";
+// let name = text.replaceAll("a", "@");
+// console.log(name);
+
+
+// 7-masala
+let text = "Programming";
+let name = text.slice(0, 5);
 console.log(name);
