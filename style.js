@@ -1326,6 +1326,6 @@
 
 
 // 12-masala
-let text = "Hello";
-let name = text.split("").reverse().join("");
-console.log(name);
+// let text = "Hello";
+// let name = text.split("").reverse().join("");
+// console.log(name);
