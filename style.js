@@ -1348,3 +1348,6 @@
 // let name = text.split("a").length-1;
 //   console.log(name);
   
+
+// 16-masala
+let phone = "+99s901234567";
