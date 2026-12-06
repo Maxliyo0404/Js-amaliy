@@ -1389,3 +1389,68 @@
 // }else{
 //     console.log(`${ism} : Ism qabul qilindi`)
 // }
+
+
+// Objectlar:
+
+// let studentInfo = {
+//   firstname: "Maxliyo",
+//   lastname: "Mirzaraimova",
+//   age: 34,
+//   years:function(){
+//     return `${2026 - this.age}`
+//   },
+//   school(){
+//     return `${2026 - this.age + 8} - ${2026 - this.age + 17}`
+//   }
+  
+// }
+// let {firstname: a, lastname: b, age:c} =studentInfo;
+// console.log(studentInfo.years());
+// console.log(studentInfo.school());
+// console.log(a);
+// console.log(b);
+// console.log(c);
+
+// let product = [
+//     {
+//         name : "olma",
+//         price : 12000,
+//         discount : 20
+//     },
+//     {
+//         name : "olma",
+//         price : 12000,
+//         discount : 20
+//     },
+//     {
+//         name : "olma",
+//         price : 12000,
+//         discount : 20
+//     },
+//     {
+//         name : "olma",
+//         price : 12000,
+//         discount : 20
+//     },
+//     {
+//         name : "olma",
+//         price : 12000,
+//         discount : 20
+//     }
+// ]
+
+// function getAllSum(){
+//     let sum = 0
+//     for(el of product ){
+//         if(el.price){
+
+//             sum += el.price
+           
+            
+//         }
+
+        
+//     }
+//     return sum
+// } console.log(getAllSum());
