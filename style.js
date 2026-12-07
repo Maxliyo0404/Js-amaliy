@@ -1482,5 +1482,10 @@ function getNamesByGrade(students, grade) {
   return{...student, grade: studentGrade}
   })
   const filteredStudents = gradedStudents.filter((student) => student.grade === grade);
-const name = filteredStudents.map((student) => student.name)
+const names = filteredStudents.map((student) => student.name);
+return names;
 }
+console.log(getNamesByGrade(students, 5))
+console.log(getNamesByGrade(students, 4))
+console.log(getNamesByGrade(students, 3))
+
