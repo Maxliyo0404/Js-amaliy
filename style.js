@@ -1471,5 +1471,10 @@ const students = [
 function getNamesByGrade(students, grade) {
   const gradedStudents = students.map((student) =>{
     let studentGrade;
+    if (student.percent >= 85 && student.percent <= 100) {
+      studentGrade = 5;
+    }else if(student.percent >= 85 && student.percent <= 100){
+     studentGrade = 4;
+    }
   })
 }
