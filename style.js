@@ -1475,6 +1475,8 @@ function getNamesByGrade(students, grade) {
       studentGrade = 5;
     }else if(student.percent >= 70 && student.percent < 85){
      studentGrade = 4;
+    }else if () {
+      studentGrade = 3;
     }
   })
 }
