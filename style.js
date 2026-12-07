@@ -1473,7 +1473,7 @@ function getNamesByGrade(students, grade) {
     let studentGrade;
     if (student.percent >= 85 && student.percent <= 100) {
       studentGrade = 5;
-    }else if(student.percent >= 85 && student.percent <= 100){
+    }else if(student.percent >= 70 && student.percent < 85){
      studentGrade = 4;
     }
   })
