@@ -1478,5 +1478,9 @@ function getNamesByGrade(students, grade) {
     }else if (student.percent >= 60 && student.percent < 70) {
       studentGrade = 3;
     }
+    
+  return{...student, grade: studentGrade}
   })
+  const filteredStudents = gradedStudents.filter((student) => student.grade === grade);
+const name = filteredStudents.map((student) => student.name)
 }
