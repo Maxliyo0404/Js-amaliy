@@ -1467,3 +1467,9 @@ const students = [
   { name: "Katie", percent: 90 },
   { name: "Anna", percent: 75 },
 ];
+
+function getNamesByGrade(students, grade) {
+  const gradedStudents = students.map((student) =>{
+    let studentGrade;
+  })
+}
