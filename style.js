@@ -1459,33 +1459,33 @@
 
 //  1-Masala
 
-const students = [
-  { name: "Quincy", percent: 96 },
-  { name: "Jason", percent: 84 },
-  { name: "Alexis", percent: 100 },
-  { name: "Sam", percent: 65 },
-  { name: "Katie", percent: 90 },
-  { name: "Anna", percent: 75 },
-];
+// const students = [
+//   { name: "Quincy", percent: 96 },
+//   { name: "Jason", percent: 84 },
+//   { name: "Alexis", percent: 100 },
+//   { name: "Sam", percent: 65 },
+//   { name: "Katie", percent: 90 },
+//   { name: "Anna", percent: 75 },
+// ];
 
-function getNamesByGrade(students, grade) {
-  const gradedStudents = students.map((student) =>{
-    let studentGrade;
-    if (student.percent >= 85 && student.percent <= 100) {
-      studentGrade = 5;
-    }else if(student.percent >= 70 && student.percent < 85){
-     studentGrade = 4;
-    }else if (student.percent >= 60 && student.percent < 70) {
-      studentGrade = 3;
-    }
+// function getNamesByGrade(students, grade) {
+//   const gradedStudents = students.map((student) =>{
+//     let studentGrade;
+//     if (student.percent >= 85 && student.percent <= 100) {
+//       studentGrade = 5;
+//     }else if(student.percent >= 70 && student.percent < 85){
+//      studentGrade = 4;
+//     }else if (student.percent >= 60 && student.percent < 70) {
+//       studentGrade = 3;
+//     }
     
-  return{...student, grade: studentGrade}
-  })
-  const filteredStudents = gradedStudents.filter((student) => student.grade === grade);
-const names = filteredStudents.map((student) => student.name);
-return names;
-}
-console.log(getNamesByGrade(students, 5))
-console.log(getNamesByGrade(students, 4))
-console.log(getNamesByGrade(students, 3))
+//   return{...student, grade: studentGrade}
+//   })
+//   const filteredStudents = gradedStudents.filter((student) => student.grade === grade);
+// const names = filteredStudents.map((student) => student.name);
+// return names;
+// }
+// console.log(getNamesByGrade(students, 5))
+// console.log(getNamesByGrade(students, 4))
+// console.log(getNamesByGrade(students, 3))
 
