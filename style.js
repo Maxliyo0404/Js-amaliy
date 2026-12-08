@@ -1695,6 +1695,11 @@ function getTruthyFalsy(){
 console.log(getTruthyFalsy());*/
 
 // 18-masala
+// const names = "Men Abdulaziz Programmerman";
+// const ism = names.split(' ').map((a) => a.length);
+// console.log(ism);
+
+// 19-masala
 const names = "Men Abdulaziz Programmerman";
-const ism = names.split(' ').map((a) => a.length);
+const ism = names.split('');
 console.log(ism);
