@@ -1556,7 +1556,7 @@
 
 
 // 9-Masala
-let products = [
+/*let products = [
   { id: 6, name: "Smarthpone", price: 12000, rating: 4.5, discount: 20 },
   { id: 2, name: "Acer", price: 10000, rating: 4.3, discount: 10 },
   { id: 1, name: "Mac book", price: 17000, rating: 4.7, discount: 40 },
@@ -1568,5 +1568,20 @@ const byWord = [...products].sort((a, b) => a.name.localeCompare(b.name));
 const byPrice =[...products].sort((a, b) => a.price - b.price);
 const byRating =[...products].sort((a, b) => a.rating - b.rating);
 const byDiscount =[...products].sort((a, b) => a.discount - b.discount);
+console.log("By ID:", byId);
+console.log("By Name:", byWord);
+console.log("By Price:", byPrice);
+console.log("By Rating:", byRating);
+console.log("By Discount:", byDiscount);*/
 
 
+// 9-Masala
+let products = [
+  { id: 6, name: "Smarthpone", price: 12000, rating: 4.5, discount: 20 },
+  { id: 2, name: "Acer", price: 10000, rating: 4.3, discount: 10 },
+  { id: 1, name: "Mac book", price: 17000, rating: 4.7, discount: 40 },
+  { id: 4, name: "HP", price: 21000, rating: 4.1, discount: 30 },
+  { id: 5, name: "Dell", price: 35000, rating: 4.9, discount: 30 },
+];
+
+const byRating =[...products].sort((a, b) => a.rating - b.rating[0]);
