@@ -1517,3 +1517,13 @@
 // const ism = matn.split(' ').map((son) => son[0]).join('');
 
 // console.log(ism);
+
+
+//  6-Masala
+const user =[
+{name: 'John', age: 13},
+{name: 'Mark', age: 56},
+{name: 'Rachel', age: 45},
+{name: 'Nate', age: 67},
+{name: 'Jeniffer', age: 65}
+]
