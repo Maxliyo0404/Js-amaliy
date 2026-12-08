@@ -1503,3 +1503,8 @@
 // const sonlar = [1, 2, 3, 4, 5, 6];
 // const result = sonlar.map((son) => son * son);
 // console.log(result);
+
+
+const sonlar =  [ 1, -4, 12, 0, -3, 29, -150];
+const result = sonlar.filter((son)=> son > 0);
+console.log(result);
