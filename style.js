@@ -1584,4 +1584,5 @@ let products = [
   { id: 5, name: "Dell", price: 35000, rating: 4.9, discount: 30 },
 ];
 
-const byRating =[...products].sort((a, b) => a.rating - b.rating[0]);
+const byRating =[...products].sort((a, b) => b.rating - a.rating)[0];
+console.log(byRating);
