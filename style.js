@@ -1532,3 +1532,12 @@
 // const engKatta = yosh[yosh.length -1].age;
 // const result = engKatta - engYosh;
 // console.log(result);
+
+
+//  7-Masala
+
+const number = [2, 45, 78, 66, 91, 10, 33, 24, 31, 97, 88];
+const juft = number.filter((son) => son % 2 === 0);
+const toq = number.filter((son) => son % 2 !== 0);
+console.log(` Juft sonlar: ${juft}`);
+console.log(` Toq sonlar: ${toq}`);
