@@ -1718,13 +1718,24 @@ console.log(son);*/
 
 
 // 21-masala
-function digitSum(n) {
-  if (n === 0) {
-    return 0
-  }
-  const oxiri = n % 10;
-  const qolgan = Math.floor(n / 10)
-  return oxiri + digitSum(qolgan)
-}
-console.log(digitSum(1234));
+// function digitSum(n) {
+//   if (n === 0) {
+//     return 0
+//   }
+//   const oxiri = n % 10;
+//   const qolgan = Math.floor(n / 10)
+//   return oxiri + digitSum(qolgan)
+// }
+// console.log(digitSum(1234));
 
+
+// 22-masala
+
+const pupils = [
+  { name: "Elbek", protcent: 95 },
+  { name: "Zafar", protcent: 78 },
+  { name: "Aziz", protcent: 83 },
+  { name: "Jasur", protcent: 88 },
+  { name: "Bobur", protcent: 66 },
+  { name: "Kamron", protcent: 75 },
+];
