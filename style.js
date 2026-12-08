@@ -1619,5 +1619,5 @@ let products = [
   { id: 4, name: "HP", price: 21000, rating: 4.1, discount: 30 },
   { id: 5, name: "Dell", price: 35000, rating: 4.9, discount: 30 },
 ];
-const byName = [...products]
-console.log(byPrice);
+const byName = [...products].map((names) => names.name).sort();
+console.log(byName);
