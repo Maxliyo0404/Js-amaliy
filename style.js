@@ -1520,15 +1520,15 @@
 
 
 //  6-Masala
-const user =[
-{name: 'John', age: 13},
-{name: 'Mark', age: 56},
-{name: 'Rachel', age: 45},
-{name: 'Nate', age: 67},
-{name: 'Jeniffer', age: 65}
-]
-const yosh = user.sort((a, b) => a.age - b.age);
-const engYosh = yosh[0].age;
-const engKatta = yosh[yosh.length -1].age;
-const result = engKatta - engYosh;
-console.log(result);
+//const user =[
+// {name: 'John', age: 13},
+// {name: 'Mark', age: 56},
+// {name: 'Rachel', age: 45},
+// {name: 'Nate', age: 67},
+// {name: 'Jeniffer', age: 65}
+// ]
+// const yosh = user.sort((a, b) => a.age - b.age);
+// const engYosh = yosh[0].age;
+// const engKatta = yosh[yosh.length -1].age;
+// const result = engKatta - engYosh;
+// console.log(result);
