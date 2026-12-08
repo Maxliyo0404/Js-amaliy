@@ -1513,7 +1513,7 @@
 
 
 //  5-Masala
-const matn = 'George Raymond Richard Martin';
-const ism = matn.split(' ').map((son) => son[0]).join('');
+// const matn = 'George Raymond Richard Martin';
+// const ism = matn.split(' ').map((son) => son[0]).join('');
 
-console.log(ism);
+// console.log(ism);
