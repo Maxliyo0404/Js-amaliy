@@ -1565,6 +1565,8 @@ let products = [
 ];
 const byId = [...products].sort((a, b) => a.id - b.id);
 const byWord = [...products].sort((a, b) => a.name.localeCompare(b.name));
-const byPrice =[...products].some((a, b) = a.price - b.price);
-console.log(byPrice);
+const byPrice =[...products].sort((a, b) => a.price - b.price);
+const byRating =[...products].sort((a, b) => a.rating - b.rating);
+const byDiscount =[...products].sort((a, b) => a.discount - b.discount);
+
 
