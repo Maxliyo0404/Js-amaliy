@@ -1497,3 +1497,6 @@
 //   return a
 // }, {})
 // console.log(animalRed);
+
+
+//  3-Masala
