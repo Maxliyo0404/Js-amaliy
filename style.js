@@ -1541,3 +1541,13 @@
 // const toq = number.filter((son) => son % 2 !== 0);
 // console.log(` Juft sonlar: ${juft}`);
 // console.log(` Toq sonlar: ${toq}`);
+
+
+//  8-Masala
+
+const numbers = [2, 4, 7, 5, 3, 4, 2, 5, 8, 12, 2, 3, 5, 12, 7];
+const number = numbers.reduce((a, b) =>{
+   a[b] = (a[b] || 0) + 1;
+   return a
+},{})
+console.log(number);
