@@ -1500,4 +1500,5 @@
 
 
 //  3-Masala
-const son = [1, 2, 3, 4, 5, 6];
+const sonlar = [1, 2, 3, 4, 5, 6];
+const result = sonlar.map((son) => son * son);
