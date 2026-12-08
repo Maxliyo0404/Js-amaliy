@@ -1682,12 +1682,15 @@ console.log(byName);*/
 
 // 17masala
 
-const names = [false, 1, 10, "", null, "abdulaziz", 1.13, 0];
+/*const names = [false, 1, 10, "", null, "abdulaziz", 1.13, 0];
 
-function getTruthyFalsy(arr){
-  const truthy = names.filter((elemt) => Boolean(elemt));
-  const
-  return truthy
+function getTruthyFalsy(){
+  const truthy = names.filter((item) => Boolean(item));
+  const falsy = names.filter((item) => !item)
+  return{
+    truthy: truthy,
+    falsy: falsy
+  }
 }
-console.log(getTruthyFalsy());
+console.log(getTruthyFalsy());*/
 
