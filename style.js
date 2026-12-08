@@ -1545,9 +1545,11 @@
 
 //  8-Masala
 
-const numbers = [2, 4, 7, 5, 3, 4, 2, 5, 8, 12, 2, 3, 5, 12, 7];
-const number = numbers.reduce((a, b) =>{
-   a[b] = (a[b] || 0) + 1;
-   return a
-},{})
-console.log(number);
+// const numbers = [2, 4, 7, 5, 3, 4, 2, 5, 8, 12, 2, 3, 5, 12, 7];
+// const number = numbers.reduce((a, b) =>{
+//   if (!a.includes(b)) {
+//     a.push(b)
+//   }
+//   return a;
+// },[])
+// console.log(number);
