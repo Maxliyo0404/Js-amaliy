@@ -1700,6 +1700,9 @@ console.log(getTruthyFalsy());*/
 // console.log(ism);
 
 // 19-masala
-const names = "Men Abdulaziz Programmerman";
-const ism = names.split('');
-console.log(ism);
+// const names = "Men Abdulaziz Programmerman";
+// const ism = names.split('').some((a) => a === " ");
+// console.log(ism);
+  
+
+//20-masala
