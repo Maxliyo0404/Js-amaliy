@@ -1504,9 +1504,12 @@
 // const result = sonlar.map((son) => son * son);
 // console.log(result);
 
+//  4-Masala
+// const sonlar =  [ 1, -4, 12, 0, -3, 29, -150];
+// const result = sonlar.filter((son)=> son > 0);
+// const results = result.reduce((a, b) => a + b, 0);
+// console.log(result);
+// console.log(results);
 
-const sonlar =  [ 1, -4, 12, 0, -3, 29, -150];
-const result = sonlar.filter((son)=> son > 0);
-const results = result.reduce((a, b) => a + b, 0);
-console.log(result);
-console.log(results);
+
+//  5-Masala
