@@ -1513,3 +1513,6 @@
 
 
 //  5-Masala
+const matn = 'George Raymond Richard Martin';
+const ism = matn.split(' ');
+console.log(ism);
