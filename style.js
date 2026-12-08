@@ -1731,7 +1731,7 @@ console.log(son);*/
 
 // 22-masala
 
-const pupils = [
+/*const pupils = [
   { name: "Elbek", protcent: 95 },
   { name: "Zafar", protcent: 78 },
   { name: "Aziz", protcent: 83 },
@@ -1739,3 +1739,35 @@ const pupils = [
   { name: "Bobur", protcent: 66 },
   { name: "Kamron", protcent: 75 },
 ];
+const byProtcent = pupils.reduce((a, b) => a + b.protcent, 0);
+const orta = byProtcent / pupils.length;
+console.log(orta);
+
+const byPuplis = pupils.map((item) =>{
+  return{
+    ...item,
+    isPassade: item.protcent >= 80
+  }
+})
+console.log(byPuplis);*/
+
+
+
+// 23-masala
+
+// const pupils = [
+//   { name: "Elbek", protcent: 95 },
+//   { name: "Zafar", protcent: 78 },
+//   { name: "Aziz", protcent: 83 },
+//   { name: "Jasur", protcent: 88 },
+//   { name: "Bobur", protcent: 66 },
+//   { name: "Kamron", protcent: 75 },
+// ];
+// const byGrade = pupils.map((item)=>{
+//   const grade = item.protcent >= 90 ? 5 : item.protcent >= 80 ? 4 : item.protcent >= 70 ? 3 : 2;
+//   return{
+//     ...item, 
+//     grade,
+//   }
+// })
+// console.log(byGrade);
