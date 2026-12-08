@@ -1489,3 +1489,11 @@
 // console.log(getNamesByGrade(students, 4))
 // console.log(getNamesByGrade(students, 3))
 
+
+//  2-Masala
+const animals = ['dog', 'chicken', 'cat', 'dog', 'chicken', 'chicken', 'rabbit'];
+const animalRed = animals.reduce((a, b)=>{
+  a[b] =(a[b] || 0) + 1;
+  return a
+})
+console.log(animalRed);
