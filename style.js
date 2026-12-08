@@ -1678,4 +1678,16 @@ console.log(byName);*/
 //  const names = 'SalomDunyo';
 //  const soz = names.split('').every((a)=> /[a-zA-Z]/.test(a));
 //  console.log(soz);
- 
+  
+
+// 17masala
+
+const names = [false, 1, 10, "", null, "abdulaziz", 1.13, 0];
+
+function getTruthyFalsy(arr){
+  const truthy = names.filter((elemt) => Boolean(elemt));
+  const
+  return truthy
+}
+console.log(getTruthyFalsy());
+
