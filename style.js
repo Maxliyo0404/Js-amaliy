@@ -1680,7 +1680,7 @@ console.log(byName);*/
 //  console.log(soz);
   
 
-// 17masala
+// 17-masala
 
 /*const names = [false, 1, 10, "", null, "abdulaziz", 1.13, 0];
 
@@ -1694,3 +1694,7 @@ function getTruthyFalsy(){
 }
 console.log(getTruthyFalsy());*/
 
+// 18-masala
+const names = "Men Abdulaziz Programmerman";
+const ism = names.split(' ').map((a) => a.length);
+console.log(ism);
