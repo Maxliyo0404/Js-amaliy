@@ -1527,5 +1527,7 @@ const user =[
 {name: 'Nate', age: 67},
 {name: 'Jeniffer', age: 65}
 ]
-const yosh = user.sort((a, b) => a.age + b.age);
-console.log(yosh);
+const yosh = user.sort((a, b) => a.age - b.age);
+const engYosh = yosh[0].age;
+const engKatta = yosh[yosh.length -1].age
+console.log(engKatta);
