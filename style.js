@@ -1529,5 +1529,6 @@ const user =[
 ]
 const yosh = user.sort((a, b) => a.age - b.age);
 const engYosh = yosh[0].age;
-const engKatta = yosh[yosh.length -1].age
+const engKatta = yosh[yosh.length -1].age;
+const result = engKatta - engYosh;
 console.log(engKatta);
