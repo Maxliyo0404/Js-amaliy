@@ -1706,3 +1706,12 @@ console.log(getTruthyFalsy());*/
   
 
 //20-masala
+
+ const number ={
+  a: 2, 
+  b: 5, 
+  c: 7
+  
+}
+const son = Object.entries(number).map((a) => a.join(""))
+console.log(son);
