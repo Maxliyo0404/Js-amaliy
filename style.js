@@ -1707,11 +1707,24 @@ console.log(getTruthyFalsy());*/
 
 //20-masala
 
- const number ={
+/* const number ={
   a: 2, 
   b: 5, 
   c: 7
   
 }
 const son = Object.entries(number).map((a) => a.join(""))
-console.log(son);
+console.log(son);*/
+
+
+// 21-masala
+function digitSum(n) {
+  if (n === 0) {
+    return 0
+  }
+  const oxiri = n % 10;
+  const qolgan = Math.floor(n / 10)
+  return oxiri + digitSum(qolgan)
+}
+console.log(digitSum(1234));
+
