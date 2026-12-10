@@ -1822,4 +1822,6 @@ for(let i = 1; i <= n; i++){
   console.log(k);
   
 }*/
-//For1-masala
+//For2-masala
+
+let konfet = 2000;
