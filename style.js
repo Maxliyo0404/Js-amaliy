@@ -1784,9 +1784,10 @@ const pupils = [
 ];
 
 const  isPassed = pupils.map((item) =>{
-  if () {
-    
+  if (item.protcent >= 70) {
+     return true;
   } else {
-    
+    return false
   }
 })
+console.log(isPassed);
