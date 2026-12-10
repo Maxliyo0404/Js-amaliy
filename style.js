@@ -1816,7 +1816,6 @@ console.log(byPuplis);*/
 //For1-masala
 /*let k = 2;
 let n = 8;
-let sum =0
 for(let i = 1; i <= n; i++){
  
   console.log(k);
@@ -1824,9 +1823,16 @@ for(let i = 1; i <= n; i++){
 }*/
 //For2-masala
 
-let konfet = 2000;
-for(let i = 1; i <= 10; i++){
- let kg = i / 10;
-  console.log(`${kg} kg = ${kg * konfet}so'm `);
-}
+// let konfet = 1000;
+// for(let i = 1; i <= 10; i++){
+//  let kg = i / 10;
+//   console.log(`${kg} kg = ${kg * konfet}so'm `);
+// }
  
+//For3-masala
+let n = 6;
+for(let i = 1; i <= n; i++){
+let S = n ** 2 +(n+1)**2+(n+2)**2;
+console.log(S);
+ 
+}
