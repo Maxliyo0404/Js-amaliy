@@ -1783,4 +1783,10 @@ const pupils = [
   { name: "Kamron", protcent: 75 },
 ];
 
-const  isPassed = pupils.map(())
+const  isPassed = pupils.map((item) =>{
+  if () {
+    
+  } else {
+    
+  }
+})
