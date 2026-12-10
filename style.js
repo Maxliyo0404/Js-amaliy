@@ -1830,10 +1830,10 @@ for(let i = 1; i <= n; i++){
 // }
  
 //For3-masala
-let n = 6;
-let S = 0
-for(let i = n; i <= 2 * n; i++){
-S += i * i;
+// let n = 6;
+// let S = 0
+// for(let i = n; i <= 2 * n; i++){
+// S += i * i;
  
-}
-console.log(S);
+// }
+// console.log(S);
