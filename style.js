@@ -1811,3 +1811,6 @@ const byPuplis = pupils.reduce((a, item) =>{
 {passed: 0, failed: 0}
 );
 console.log(byPuplis);*/
+
+// ﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALAR
+//For1-masala
