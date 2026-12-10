@@ -1791,7 +1791,7 @@ console.log(byPuplis);*/
 
 
 
-const pupils = [
+/*const pupils = [
   { name: "Elbek", protcent: 95 },
   { name: "Zafar", protcent: 78 },
   { name: "Aziz", protcent: 83 },
@@ -1810,4 +1810,4 @@ const byPuplis = pupils.reduce((a, item) =>{
 },
 {passed: 0, failed: 0}
 );
-console.log(byPuplis);
+console.log(byPuplis);*/
