@@ -1804,6 +1804,7 @@ const byPuplis = pupils.reduce((a, item) =>{
   if (item.protcent >= 70) {
      a.passed++;
   } else {
-    
+    a.failed++;
   }
+  return a;
 })
