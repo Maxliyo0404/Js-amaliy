@@ -1807,4 +1807,5 @@ const byPuplis = pupils.reduce((a, item) =>{
     a.failed++;
   }
   return a;
-})
+},
+)
