@@ -1833,6 +1833,6 @@ for(let i = 1; i <= n; i++){
 let n = 6;
 let S = 0
 for(let i = n; i <= 2 * n; i++){
-S
+S += i * i;
  
 }
