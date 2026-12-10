@@ -1825,7 +1825,7 @@ for(let i = 1; i <= n; i++){
 //For2-masala
 
 let konfet = 2000;
-for(let i = 1; i <= konfet; i++){
+for(let i = 1; i <= 10; i++){
   console.log(konfet);
   
 }
