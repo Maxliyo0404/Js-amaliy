@@ -1801,7 +1801,7 @@ const pupils = [
 ];
 
 const byPuplis = pupils.reduce((a, item) =>{
-  if () {
+  if (item.protcent >= 70) {
     
   } else {
     
