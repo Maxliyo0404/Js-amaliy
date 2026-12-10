@@ -1836,3 +1836,4 @@ for(let i = n; i <= 2 * n; i++){
 S += i * i;
  
 }
+console.log(S);
