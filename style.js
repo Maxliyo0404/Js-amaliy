@@ -1787,4 +1787,4 @@ const  byPuplis = pupils.map((item) =>({
   ...item,
   isPassaed: item.protcent >= 70,
 }));
-console.log(isPassed);
+console.log(byPuplis);
