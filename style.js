@@ -1826,6 +1826,7 @@ for(let i = 1; i <= n; i++){
 
 let konfet = 2000;
 for(let i = 1; i <= 10; i++){
-  console.log(konfet);
-  
+ let kg = i / 10;
+  console.log(`${kg} kg = ${kg * konfet}so'm `);
 }
+ 
