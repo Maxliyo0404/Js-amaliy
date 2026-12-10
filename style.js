@@ -1783,4 +1783,4 @@ const pupils = [
   { name: "Kamron", protcent: 75 },
 ];
 
-const 
+const  isPassed = 
