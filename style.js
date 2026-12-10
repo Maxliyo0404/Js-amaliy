@@ -1799,3 +1799,5 @@ const pupils = [
   { name: "Bobur", protcent: 66 },
   { name: "Kamron", protcent: 75 },
 ];
+
+const byPuplis = 
