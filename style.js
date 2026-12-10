@@ -1814,3 +1814,12 @@ console.log(byPuplis);*/
 
 // ﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALAR
 //For1-masala
+/*let k = 2;
+let n = 8;
+let sum =0
+for(let i = 1; i <= n; i++){
+ 
+  console.log(k);
+  
+}*/
+//For1-masala
