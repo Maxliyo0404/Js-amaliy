@@ -1795,9 +1795,9 @@ const pupils = [
   { name: "Elbek", protcent: 95 },
   { name: "Zafar", protcent: 78 },
   { name: "Aziz", protcent: 83 },
-  { name: "Jasur", protcent: 88 },
+  { name: "Jasur", protcent: 58 },
   { name: "Bobur", protcent: 66 },
-  { name: "Kamron", protcent: 75 },
+  { name: "Kamron", protcent: 55 },
 ];
 
 const byPuplis = pupils.reduce((a, item) =>{
