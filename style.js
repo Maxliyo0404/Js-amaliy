@@ -1774,7 +1774,7 @@ console.log(byPuplis);*/
 
 
 // 24-masala
-const pupils = [
+/*const pupils = [
   { name: "Elbek", protcent: 95 },
   { name: "Zafar", protcent: 78 },
   { name: "Aziz", protcent: 83 },
@@ -1787,7 +1787,7 @@ const  byPuplis = pupils.map((item) =>({
   ...item,
   isPassaed: item.protcent >= 70,
 }));
-console.log(byPuplis);
+console.log(byPuplis);*/
 
 
 
