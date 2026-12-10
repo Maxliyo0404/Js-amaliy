@@ -1783,8 +1783,8 @@ const pupils = [
   { name: "Kamron", protcent: 75 },
 ];
 
-const  byPuplis = pupils.map((item) =>{
+const  byPuplis = pupils.map((item) =>({
   ...item,
-  isPassaed:
-})
+  isPassaed: item.protcent >= 70,
+}));
 console.log(isPassed);
