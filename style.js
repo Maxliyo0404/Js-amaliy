@@ -1800,6 +1800,10 @@ const pupils = [
   { name: "Kamron", protcent: 75 },
 ];
 
-const byPuplis = pupils.reduce((a, b) =>{
-  
+const byPuplis = pupils.reduce((a, item) =>{
+  if () {
+    
+  } else {
+    
+  }
 })
