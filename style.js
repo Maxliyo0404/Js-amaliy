@@ -1788,3 +1788,14 @@ const  byPuplis = pupils.map((item) =>({
   isPassaed: item.protcent >= 70,
 }));
 console.log(byPuplis);
+
+
+
+const pupils = [
+  { name: "Elbek", protcent: 95 },
+  { name: "Zafar", protcent: 78 },
+  { name: "Aziz", protcent: 83 },
+  { name: "Jasur", protcent: 88 },
+  { name: "Bobur", protcent: 66 },
+  { name: "Kamron", protcent: 75 },
+];
