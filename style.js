@@ -1864,3 +1864,5 @@ for(let i = 1; i <= n; i++){
     
 //   }inner();
 // }get()
+
+function show()
