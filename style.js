@@ -1871,8 +1871,10 @@ let user = {
   get fulname(){
     return this.firstName + " " + this.lastName
   },
-  set users(){
-    this
+  set users(name){
+    this.firstName = name;
   }
+
 }
+user.firstName = "Sitora";
 console.log(user.fulname);
