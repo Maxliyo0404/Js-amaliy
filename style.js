@@ -1847,12 +1847,12 @@ for(let i = 1; i <= n; i++){
 //  console.log(S);
 
 
-function show(get){
-  console.log(get);
+// function show(get){
+//   console.log(get);
   
-  if(get === 5){
-    return ;
-  }
-  show(get -= 1)
-}
-show(15);
+//   if(get === 5){
+//     return ;
+//   }
+//   show(get -= 1)
+// }
+// show(15);
