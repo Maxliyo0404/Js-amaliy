@@ -1838,10 +1838,21 @@ for(let i = 1; i <= n; i++){
 // }
 // console.log(S);
 
-//For4-masala
- let n = 5;
- let S = 0
- for(let i = n; i <= 2* n; i++){
- S += i;
- }
- console.log(S);
+// //For4-masala
+//  let n = 5;
+//  let S = 0
+//  for(let i = n; i <= 2* n; i++){
+//  S += i;
+//  }
+//  console.log(S);
+
+
+function show(get){
+  console.log(get);
+  
+  if(get === 5){
+    return ;
+  }
+  show(get -= 1)
+}
+show(15);
