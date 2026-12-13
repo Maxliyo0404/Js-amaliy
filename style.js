@@ -1865,16 +1865,16 @@ for(let i = 1; i <= n; i++){
 //   }inner();
 // }get()
 
-let user = {
-  firstName: "Mahliyo",
-  lastName: "Mirzaraimova",
-  get fulname(){
-    return this.firstName + " " + this.lastName
-  },
-  set users(name){
-    this.firstName = name;
-  }
+// let user = {
+//   firstName: "Mahliyo",
+//   lastName: "Mirzaraimova",
+//   get fulname(){
+//     return this.firstName + " " + this.lastName
+//   },
+//   set users(name){
+//     this.firstName = name;
+//   }
 
-}
-user.firstName = "Sitora";
-console.log(user.fulname);
+// }
+// user.firstName = "Sitora";
+// console.log(user.fulname);
