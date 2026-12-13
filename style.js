@@ -1856,3 +1856,8 @@ for(let i = 1; i <= n; i++){
 //   show(get -= 1)
 // }
 // show(15);
+
+function get (){
+  let name = 'Mahliyo';
+  function
+}
