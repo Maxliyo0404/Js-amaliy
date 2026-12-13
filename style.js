@@ -1857,10 +1857,10 @@ for(let i = 1; i <= n; i++){
 // }
 // show(15);
 
-function get(){
-  let name = 'Mahliyo';
-  function inner(){
-    console.log(name);
+// function get(){
+//   let name = 'Mahliyo';
+//   function inner(){
+//     console.log(name);
     
-  }inner();
-}get()
+//   }inner();
+// }get()
