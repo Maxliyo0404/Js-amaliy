@@ -1863,4 +1863,4 @@ function get (){
     console.log(name);
     
   }inner();
-}
+}get()
