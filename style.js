@@ -1868,8 +1868,11 @@ for(let i = 1; i <= n; i++){
 let user = {
   firstName: "Mahliyo",
   lastName: "Mirzaraimova",
-  fulname(){
+  get fulname(){
     return this.firstName + " " + this.lastName
   }
+  set users(){
+    this
+  }
 }
-console.log(user.fulname());
+console.log(user.fulname);
