@@ -1859,5 +1859,8 @@ for(let i = 1; i <= n; i++){
 
 function get (){
   let name = 'Mahliyo';
-  function
+  function inner(){
+    console.log();
+    
+  }
 }
