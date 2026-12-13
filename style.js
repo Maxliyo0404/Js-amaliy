@@ -1870,7 +1870,7 @@ let user = {
   lastName: "Mirzaraimova",
   get fulname(){
     return this.firstName + " " + this.lastName
-  }
+  },
   set users(){
     this
   }
