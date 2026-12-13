@@ -1867,5 +1867,5 @@ for(let i = 1; i <= n; i++){
 
 let user = {
   firstName: "Mahliyo",
-  lastName: "Mirzaraimova"
+  lastName: "Mirzaraimova",
 }
