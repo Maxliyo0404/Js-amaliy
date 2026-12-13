@@ -1860,7 +1860,7 @@ for(let i = 1; i <= n; i++){
 function get (){
   let name = 'Mahliyo';
   function inner(){
-    console.log(a);
+    console.log();
     
-  }inner
+  }inner();
 }
