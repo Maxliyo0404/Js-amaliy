@@ -1909,4 +1909,5 @@ for(let i = 1; i <= n; i++){
 // }
 
 // 4masala
-let N = 6;
+let N = 5;
+let son = 0;
