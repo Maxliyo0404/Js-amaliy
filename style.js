@@ -1886,4 +1886,7 @@ for(let i = 1; i <= n; i++){
 // 1masala 
 let k = 4;
 let n = 6;
-for(let i = 1 ; i <= n )
+for(let i = 1 ; i <= n; i++){
+  console.log(k);
+  
+}
