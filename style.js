@@ -1911,6 +1911,8 @@ for(let i = 1; i <= n; i++){
 // 4masala
 let N = 5;
 let son = 0;
-for(let i = 1; i <= N; i++){
+for(let i = 1; i <=  N; i++){
+  son += i  ;
+  console.log(son);
   
 }
