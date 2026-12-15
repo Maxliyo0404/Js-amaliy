@@ -1884,9 +1884,9 @@ for(let i = 1; i <= n; i++){
 /// For masalalari
 
 // 1masala 
-let k = 4;
-let n = 6;
-for(let i = 1 ; i <= n; i++){
-  console.log(k);
+// let k = 4;
+// let n = 6;
+// for(let i = 1 ; i <= n; i++){
+//   console.log(k);
   
-}
+// }
