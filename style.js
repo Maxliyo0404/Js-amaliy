@@ -1922,3 +1922,11 @@ for(let i = 1; i <= n; i++){
 // 5masala
 let a = 8;
 let b = 6;
+if (a < b) {
+
+for(let i = a; i <= b; i++){
+  for(let j = 1; j <= i; i++){
+  
+  }
+}
+}
