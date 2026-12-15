@@ -1913,7 +1913,9 @@ let N = 5;
 let son = 0;
 for(let i = 1; i <=  N; i++){
   let son1 = i;
-  let daraja 
+  let daraja = N - i + 1;
+  son += son1 ** daraja;
   console.log(son);
   
 }
+console.log(son);
