@@ -1878,3 +1878,12 @@ for(let i = 1; i <= n; i++){
 // }
 // user.firstName = "Sitora";
 // console.log(user.fulname);
+
+
+
+/// For masalalari
+
+// 1masala 
+let k = 4;
+let n = 6;
+for(let i = 1 ; i <= n )
