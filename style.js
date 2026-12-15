@@ -1912,7 +1912,8 @@ for(let i = 1; i <= n; i++){
 let N = 5;
 let son = 0;
 for(let i = 1; i <=  N; i++){
-  son += i  ;
+  let son1 = i;
+  let daraja 
   console.log(son);
   
 }
