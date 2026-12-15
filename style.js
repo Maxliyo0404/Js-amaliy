@@ -1892,9 +1892,12 @@ for(let i = 1; i <= n; i++){
 // }
 
 // 2masala 
-let konfet = 1000;
-for(let i = 1; i<= 10; i++){
-  let kg = i / konfet;
-  console.log(`${kg} kg =  ${kg * konfet} so'm`);
+// let konfet = 1000;
+// for(let i = 1; i<= 10; i++){
+//   let kg = i / konfet;
+//   console.log(`${kg} kg =  ${kg * konfet} so'm`);
   
-}
+// }
+
+// 3masala 
+let n = 8;
