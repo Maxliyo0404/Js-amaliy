@@ -1920,7 +1920,7 @@ for(let i = 1; i <= n; i++){
 // console.log(son);
 
 // 5masala
-let a = 8;
+let a = 2;
 let b = 6;
 if (a < b) {
 
