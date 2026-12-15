@@ -1900,10 +1900,10 @@ for(let i = 1; i <= n; i++){
 // }
 
 // 3masala 
-let n = 8;
-let S = 0
-for(let i = n; i <= 2 * n; i++){
- S += i * i;
- console.log(S);
+// let n = 8;
+// let S = 0
+// for(let i = n; i <= 2 * n; i++){
+//  S += i * i;
+//  console.log(S);
  
-}
+// }
