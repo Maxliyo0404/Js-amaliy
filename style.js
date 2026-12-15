@@ -1907,3 +1907,6 @@ for(let i = 1; i <= n; i++){
 //  console.log(S);
  
 // }
+
+// 4masala
+let N = 6;
