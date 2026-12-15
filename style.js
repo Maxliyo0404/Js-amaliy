@@ -1926,7 +1926,10 @@ if (a < b) {
 
 for(let i = a; i <= b; i++){
   for(let j = 1; j <= i; i++){
-  
+   console.log(i);
+   
   }
 }
+}else{
+  console.log("Xato: A soni B dan kichik bo'lishi kerak!");
 }
