@@ -1920,3 +1920,5 @@ for(let i = 1; i <= n; i++){
 // console.log(son);
 
 // 5masala
+let a = 8;
+let b = 6;
