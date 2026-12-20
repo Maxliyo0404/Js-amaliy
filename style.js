@@ -2021,3 +2021,47 @@ for(let i = 1; i <= n; i++){
 //   product *= kopaytma;
 //  }
 //  console.log(product.toFixed(4));
+
+
+//10-masala
+  // let n = 4;
+  // let sum = 0;
+  // for(let i = 1; i <= 2 * n - 1; i++){
+  // sum += i;
+  //  console.log(sum);
+  // }
+ 
+//11-masala
+  // let n = 2;
+  // let a = 6;
+  // let sum = 1;
+  // for(let i = 1; i <= n; i++){
+  // sum *= a;
+  //  console.log(sum);
+  // }
+ 
+//12-masala
+  /*let n = 2;
+  let a = 6;
+  let daraja = 1;
+  for(let i = 1; i <= n; i++){
+  daraja *= a;
+   console.log(`${a}**${i} = ${daraja}`);
+  }
+  console.log(daraja);*/
+
+
+//13-masala
+//   let n = 2;
+//   let a = 6;
+//   let daraja = 1;
+//   let yigindi = 1;
+//   for(let i = 1; i <= n; i++){
+//   daraja *= a;
+//   yigindi += daraja;
+//    console.log(`${a}**${i} = ${daraja}`);
+  
+//   }
+// console.log("Yig'indi S =", yigindi);
+
+ 
