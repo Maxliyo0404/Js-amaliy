@@ -2056,3 +2056,9 @@ for(let i = 1; i <= n; i++){
 
   let a = 4;
   let b = 6;
+  let count = 0;
+  for(let i = a; i <= b; i++){
+    console.log(i);
+    
+    count++;
+  }
