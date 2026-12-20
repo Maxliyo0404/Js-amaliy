@@ -1989,4 +1989,11 @@ for(let i = 1; i <= n; i++){
 //    console.log(`${kg} kg = ${kg * konfet} so'm turadi`);
 //  }
 
+ // 3-masala 
+//  let n = 2;
+//  let sum = 0;
+//  for(let i = n; i <= 2 * n; i++){
+//    sum += i * i;
+//  }
+//  console.log(sum);
  
