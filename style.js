@@ -2054,18 +2054,18 @@ for(let i = 1; i <= n; i++){
 
   //1-masala
 
-  let a = 4;
-  let b = 6;
-  let count = 0;
-  for(let i = a; i <= b; i++){
-    console.log(i);
+  // let a = 4;
+  // let b = 6;
+  // let count = 0;
+  // for(let i = a; i <= b; i++){
+  //   console.log(i);
     
-    count++;
-  }
-  console.log(`Soni: ${count}`);
+  //   count++;
+  // }
+  // console.log(`Soni: ${count}`);
   
 
-  
+
   //1-masala
 
   let a = 4;
