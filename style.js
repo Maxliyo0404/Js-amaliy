@@ -2076,3 +2076,57 @@ for(let i = 1; i <= n; i++){
 // console.log("Yig'indi S =", sum);
  
  
+//15-masala
+// let N = 2;
+// let K = 8;
+// let sum = 0;
+// for(let i = 1; i <= N; i++){
+// let terma = 1;
+// for(let j = 1; j <= K; j++){
+//   terma += i
+// }
+// sum += terma
+// }
+// console.log("Yig'indi S =", sum);
+
+//16-masala
+// let N = 4;
+// let sum = 0;
+// for(let i = 1; i <= N; i++){
+//  let  daraja = 1;
+//   for(let j = 1; j <= i; j++){
+//     daraja *= i;
+//   }
+//   sum += daraja;
+// }
+// console.log("Yig'indi S =", sum);
+
+
+//17-masala
+// let a = 2;
+// let b = 6;
+// let natija = "";
+// let son = 1;
+// for(let i = a; i <= b; i++){
+//  for(let j = 1; j <= son; j++){
+//   natija += i + "";
+//  }
+//   son++;
+// }
+// console.log(natija);
+
+
+//18-masala
+// let n = 6;
+// let son = 0;
+// let yigindi = 0;
+// for(let i = 1; i <= n; i++){
+//   if (n % i === 0) {
+//     console.log(i);
+//     son ++;
+//     yigindi += i;
+    
+//   }
+// }
+// console.log("Bo'luvchilar soni:", son);
+// console.log("Bo'luvchilar yig'indisi:", yigindi);
