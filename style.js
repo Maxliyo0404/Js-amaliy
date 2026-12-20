@@ -2038,6 +2038,14 @@ for(let i = 1; i <= n; i++){
   //   N = N - K;
   //   count++;
   // }
+  
 
    // 2-masala
    let n = 128;
+   let k = 0
+   while (n > 1) {
+    n = n / 2;
+    k++;
+   }
+   console.log(k);
+   
