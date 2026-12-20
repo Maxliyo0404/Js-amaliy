@@ -1972,3 +1972,8 @@ for(let i = 1; i <= n; i++){
 //   let kg = Number(i.toFixed(1));
 //   console.log(`${kg} kg = ${kg * konfet}`);
 // }
+
+
+//5-masala
+let a = 4;
+let b = 8;
