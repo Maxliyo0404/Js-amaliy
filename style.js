@@ -2031,10 +2031,10 @@ for(let i = 1; i <= n; i++){
   // while masalalari
 
   // 1-masala
-  let N = 17;
-  let K = 5;
-  let count = 0;
-  while (N >= K) {
-    N = N - K;
-    count++;
-  }
+  // let N = 17;
+  // let K = 5;
+  // let count = 0;
+  // while (N >= K) {
+  //   N = N - K;
+  //   count++;
+  // }
