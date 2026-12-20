@@ -1998,7 +1998,7 @@ for(let i = 1; i <= n; i++){
 //7-masala
  let a = 4;
   let b = 8;
-  let sum = 1;
+  let sum = 0;
   for(let i = a; i <= b; i++){
      sum += i * i; 
   }
