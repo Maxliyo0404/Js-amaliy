@@ -2080,8 +2080,8 @@ for(let i = 1; i <= n; i++){
   
 
    //3-masala
-   let konfet = 1000;
-   for(let i = 1; i <= 10; i++){
-    console.log(`${i} kg = ${i * konfet}`);
+  //  let konfet = 1000;
+  //  for(let i = 1; i <= 10; i++){
+  //   console.log(`${i} kg = ${i * konfet}`);
     
-   }
+  //  }
