@@ -2085,3 +2085,10 @@ for(let i = 1; i <= n; i++){
   //   console.log(`${i} kg = ${i * konfet}`);
     
   //  }
+
+   //4-masala
+   let konfet = 1000;
+     for(let i = 1.2; i <= 2.01; i+=0.2){
+      let kg =Number(i.toFixed(1));
+     console.log(`${kg} kg = ${kg * konfet}`);
+   }
