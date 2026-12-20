@@ -1996,10 +1996,28 @@ for(let i = 1; i <= n; i++){
 //  console.log(sum)
 
 //7-masala
- let a = 4;
-  let b = 8;
-  let sum = 0;
-  for(let i = a; i <= b; i++){
-     sum += i * i; 
-  }
-  console.log(sum)
+//  let a = 4;
+//   let b = 8;
+//   let sum = 0;
+//   for(let i = a; i <= b; i++){
+//      sum += i * i; 
+//   }
+//   console.log(sum)
+
+//8-masala
+// let n = 4;
+// let sum = 0
+// for(let i = 1; i <= n; i++){
+//  sum += 1 / i;
+// }
+// console.log(sum);
+
+
+//9-masala
+//  let n = 4;
+//  let product = 1;
+//  for(let i = 1; i <= n; i++){
+//   let kopaytma = (10 + i )/ 10;
+//   product *= kopaytma;
+//  }
+//  console.log(product.toFixed(4));
