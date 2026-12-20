@@ -1920,16 +1920,61 @@ for(let i = 1; i <= n; i++){
 // console.log(son);
 
 // 5masala
-let a = 2;
-let b = 6;
-if (a < b) {
+// let a = 2;
+// let b = 6;
+// if (a < b) {
 
-for(let i = a; i <= b; i++){
-  for(let j = 1; j <= i; i++){
-   console.log(i);
+// for(let i = a; i <= b; i++){
+//   for(let j = 1; j <= i; i++){
+//    console.log(i);
    
-  }
-}
-}else{
-  console.log("Xato: A soni B dan kichik bo'lishi kerak!");
-}
+//   }
+// }
+// }else{
+//   console.log("Xato: A soni B dan kichik bo'lishi kerak!");
+//}
+
+// let sum = 0
+// for(let i = 0; i <= 6; i++)
+//   if (i % 2 !== 0) {
+//       sum += i
+ 
+//   console.log(sum);
+// }
+
+// let count = 1;
+
+// while (count < 10) {
+//     console.log(count);
+//     count +=2;
+// }
+
+
+// for(let i = 0; i <= 10; i++){
+//   console.log(i);
+  
+// }
+
+// let son = 2;
+// while (son <= 10) {
+
+//   son+= 1;
+// }
+//   console.log(son);
+
+
+//   let count = 2;
+
+// do {
+//   console.log(count);
+//   count++;
+// } while (count < 5)
+    
+
+
+ // For va while masalalar to'plmi:
+
+// 1-masala 
+let n = 2;
+let k = 8;
+
