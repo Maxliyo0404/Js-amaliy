@@ -2007,3 +2007,8 @@ for(let i = 1; i <= n; i++){
 //  }
 //  console.log(sum);
  
+
+//  // 5-masala 
+let A = 2;
+let B = 6;
+for(let )
