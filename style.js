@@ -2078,3 +2078,9 @@ for(let i = 1; i <= n; i++){
   // }
   // console.log(`Soni: ${count}`);
   
+
+   //3-masala
+   let konfet = 1000;
+   for(let i = 1; i <= 10; i++){
+    
+   }
