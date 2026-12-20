@@ -2082,5 +2082,7 @@ for(let i = 1; i <= n; i++){
    //3-masala
    let konfet = 1000;
    for(let i = 1; i <= 10; i++){
+    let kg = i / 10;
+    console.log(`${kg} kg = ${kg * konfet}`);
     
    }
