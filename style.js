@@ -2020,10 +2020,23 @@ for(let i = 1; i <= n; i++){
 
 
   // 6-masala
-  let n = 18;
-  for(let i = 1; i <= n; i++){
-    if (n % i === 0) {
-      console.log(i);
+  // let n = 12;
+  // for(let i = 1; i <= n; i++){
+  //   if (n % i === 0) {
+  //     console.log(i);
+      
+  //   }
+  // }
+
+  // while masalalari
+
+  // 1-masala
+  let N = 17;
+  let K = 5;
+  let count = 0
+  while () {
+    if (N / K) {
+      
       
     }
   }
