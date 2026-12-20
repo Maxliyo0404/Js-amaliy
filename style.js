@@ -68,13 +68,11 @@
 // let B = 5;
 // console.log((A % 2 !== 0 && B % 2 === 0) || (A % 2 === 0 && B % 2 !== 0));
 
-
 //7.Boolean
 //  let A =  4;
 //  let B = 6;
 //  let C = 4;
 //  console.log((A > 0) && (B > 0) && (C > 0));
-
 
 //8.Boolean
 //  let A =  -4;
@@ -93,41 +91,36 @@
 // let son = 26;
 // console.log((son >= 10 && son <= 99) && (son % 2 === 0));
 
- //11.Boolean
+//11.Boolean
 
 //   let son = 263;
 // console.log((son >= 100 && son <= 999) && (son % 2 !== 0));
-
 
 //12.Boolean
 //  let A = 6;
 //  let B = 4;
 //  let C = -6;
 //  console.log((A === -B) || (A === -C) || (B === -B) );
- 
 
- //13.Boolean
+//13.Boolean
 //  let son = 567 ;
 //  let a = (son - (son % 100)) / 100;
 //  let b =  ((son % 100) - (son % 10)) /10;
 //  let c = son % 10;
 //  console.log(a < b && b < c);
- 
+
 //  14.Boolean
 //   let son =  789;
 //   let a = (son - (son % 100)) / 100;
 //   let b =  ((son % 100) - (son % 10)) /10;
 //   let c = son % 10;
 //   console.log((a < b && b < c)|| (a > b && b > c));
- 
- 
+
 //  15.Boolean
 // let son = 232;
 // let a = (son - (son % 100)) /100;
 // let b = son % 10;
 // console.log(a === b);
-
-
 
 //Darsdagi masalalar
 
@@ -184,16 +177,13 @@
 // let a = (son - (son % 100)) / 100;
 // console.log("Yuzlar xonasidagi raqam :", a);
 
-
 // 9-masala
 // let son = 1239;
 // let b = ((son - (son % 100)) / 100) % 10;
 
 // console.log(b);
 
-
-// Uyga vazifa 
-
+// Uyga vazifa
 
 // 1-masala
 // let a = 4;
@@ -220,7 +210,6 @@
 // console.log("Hajmi", V);
 // console.log("To'la sirti", S);
 
-
 // 4-masala
 // let a = 4;
 // let b = 6;
@@ -229,7 +218,6 @@
 // let S = 2 *(a * b + b * c + a *c);
 //  console.log("Hajmi", V);
 //  console.log("To'la sirti", S);
-
 
 // 5-masala
 // let a = 4;
@@ -256,7 +244,6 @@
 // console.log("Yuzi S2 :", S2);
 // console.log("Ayirmasi S :", S);
 
-
 // 8-masala
 // let L = 25.4;
 // const PI = 3.14;
@@ -273,7 +260,6 @@
 // let L = Math.sqrt(Math.pow(x1 -x2, 2) + Math.pow(y1 - y2, 2));
 // console.log("Masofa L :", L);
 
-
 // 10-masala
 // let A = 4;
 // let B = 6;
@@ -284,7 +270,6 @@
 // let x = 8;
 // let y = 4 * Math.pow(x- 3, 6) -7 * Math.pow(x-3, 3) + 2;
 // console.log("Funksiyaning qiymat :", y);
-
 
 // 12-masala
 // let A = 4;
@@ -321,8 +306,6 @@
 //   let olma2 = Y * B;
 //   let natija = olma1 + olma2;
 //   console.log("natija :", natija);
-  
-
 
 //DARSDA ISHLANISHI KERAK BO’LGAN MASALALAR
 
@@ -362,8 +345,6 @@
 
 //  console.log("Musbat sonlar soni:", musbatSon);
 // console.log("Manfiy sonlar soni:", manfiySon);
- 
-
 
 // if3-masala
 //  let a = 4;
@@ -374,13 +355,13 @@
 
 //  if (b > 0) {
 //     kattaSon = b;
-//  } 
+//  }
 //  if (c > 0) {
 //     kattaSon = c;
 //  }
 //  if (b < 0) {
 //     kichikSon = b;
-//  } 
+//  }
 //  if (c < 0) {
 //     kichikSon = c;
 //  }
@@ -388,15 +369,13 @@
 // console.log("Eng katta son:", kattaSon);
 // console.log("Eng kichik son:", kichikSon);
 
-
-
 // if4-masala
 // let a = 4;
 // let b = 6;
 // let c = 6;
 // if (a === b) {
 // console.log("Farqli son 3-son (`c`), tartib raqami: 3")
-    
+
 // } else if (a === c) {
 //     console.log("Farqli son 2-son (`b`), tartib raqami: 2")
 
@@ -412,14 +391,14 @@
 // } else {
 //      let y = -3 * x;
 //      console.log('Natija:', y);
-     
+
 // }
 
 // if6-masala
 // let son = 6;
 // if (son === 0) {
 //     console.log("Nol:", son);
-    
+
 // }else if(son > 0){
 //   if(son % 2 === 0){
 //     console.log("Musbat juft:", son);
@@ -435,16 +414,14 @@
 //   }
 // }
 
-
-
 //UYGA VAZIFA
 
 // if1-masala
 // let son = 6;
 // if (son > 0) {
 //    son = son + 1;
- 
-// } 
+
+// }
 // console.log("Son :", son);
 
 // if2-masala
@@ -452,18 +429,17 @@
 // if (son === 0) {
 //     son = son + 10;
 //     console.log("Nolga teng:",son);
-    
+
 // } else if( son > 0 ) {
 //     son = son + 1;
 //     console.log("MusbatSon:", son);
-    
+
 // }
 //  else if( son < 0 ) {
 //     son = son  - 2;
 //     console.log("ManfiySon:", son);
-    
-// }
 
+// }
 
 // if3-masala
 // let a = 3;
@@ -472,7 +448,7 @@
 // let musbatSoni = 0;
 // if (a > 0) {
 //     musbatSoni++;
-    
+
 // } if (b > 0){
 //     musbatSoni++;
 // }
@@ -481,20 +457,19 @@
 // }
 // console.log("Musbat sonlar soni:", musbatSoni);
 
-
- //if4-masala
+//if4-masala
 //  let a = 43;
 //  let b = 43;
 //  if (a > b) {
 //     console.log("Kattason:", a);
-    
+
 //  }else if(b > a){
 //   console.log("Kattason:", b);
 //  }else {
 //     console.log("Ikkala son teng");
 // }
 
- //if5-masala
+//if5-masala
 //   let a = 33;
 //   let b = 43;
 //   if (a < b) {
@@ -520,271 +495,252 @@
 //     kichikSon = a;
 //     console.log("Katta son:", kattaSon);
 //     console.log("Kichik son:", kichikSon);
-// } 
+// }
 // else {
 
 //     console.log("Ikkala son o'zaro teng:", a, "va", b);
 // }
 
- 
 //if7-masala
-  // let A = 58;
-  // let B = 43;
+// let A = 58;
+// let B = 43;
 
-  // if (A > B) {
-  //   let temp = A;
-  //   A = B;
-  //   B = temp;
-  // } 
-  // console.log("A teng", A);
-  // console.log("B teng", B);
-  
+// if (A > B) {
+//   let temp = A;
+//   A = B;
+//   B = temp;
+// }
+// console.log("A teng", A);
+// console.log("B teng", B);
 
-  //if8-masala
-  //  let A = 58;
-  //  let B = 38;
-  //  if(A !== B){
-  //     let natija = A + B;
-  //     A = natija;
-  //     B = natija;
-  //  }else {
-  //      A = 0;
-  //      B = 0;
-       
-  //  }
-  //  console.log("A ning qiymati", A);
-  //  console.log("B ning qiymati", B);
+//if8-masala
+//  let A = 58;
+//  let B = 38;
+//  if(A !== B){
+//     let natija = A + B;
+//     A = natija;
+//     B = natija;
+//  }else {
+//      A = 0;
+//      B = 0;
 
+//  }
+//  console.log("A ning qiymati", A);
+//  console.log("B ning qiymati", B);
 
-    //if9-masala
-  //  let A = 78;
-  //  let B = 98;
-  //  if(A !== B){
-  //     let katta = Math.max(A, B);
-  //     A = katta;
-  //     B = katta;
-  //  }else {
-  //      A = 0;
-  //      B = 0;
-       
-  //  }
-  //  console.log("A ning qiymati", A);
-  //  console.log("B ning qiymati", B);
-   
+//if9-masala
+//  let A = 78;
+//  let B = 98;
+//  if(A !== B){
+//     let katta = Math.max(A, B);
+//     A = katta;
+//     B = katta;
+//  }else {
+//      A = 0;
+//      B = 0;
 
-      //if10-masala
-    // let a = 2;
-    // let b = 4;
-    // let c = 1;
-    // let kichikSon;
-    // if (a <= b && a <= c) {
-    //    kichikSon = a;
-    // }
-    // else if (b <= a && b <= c){
-    //     kichikSon = b;
-    // }
-    // else  {
-    //     kichikSon = c;
-    // }
-    // console.log("Eng kicikik son", kichikSon);
-    
-     //if11-masala
-      // let a = 4;
-      // let b = 6;
-      // let c = 8;
-      // let ortaSon;
-      // if (a <= b && b <= c ) {
-      //   ortaSon = b;
-      // }
-      // else if(b <= a && a <= c){
-      //      ortaSon = a;
-      // }
-      // else{
-      //   ortaSon = c;
-      // }
-      // console.log("O'rta Son : ", ortaSon);
-      
+//  }
+//  console.log("A ning qiymati", A);
+//  console.log("B ning qiymati", B);
 
-       //if12-masala
-      //  let a = 4;
-      //  let b = 6;
-      //  let c = 8;
-      //   if (a <= b && a <= c) {
-      //     console.log("Eng katta sonlar :", b, "va" , c);
-          
-      //   } else if(b <= a && b <= c) {
-      //     console.log("Eng katta sonlar :", a, "va" , c);
+//if10-masala
+// let a = 2;
+// let b = 4;
+// let c = 1;
+// let kichikSon;
+// if (a <= b && a <= c) {
+//    kichikSon = a;
+// }
+// else if (b <= a && b <= c){
+//     kichikSon = b;
+// }
+// else  {
+//     kichikSon = c;
+// }
+// console.log("Eng kicikik son", kichikSon);
 
-      //   }else{
-      //   console.log("Eng katta sonlar :", b, "va" , a);
+//if11-masala
+// let a = 4;
+// let b = 6;
+// let c = 8;
+// let ortaSon;
+// if (a <= b && b <= c ) {
+//   ortaSon = b;
+// }
+// else if(b <= a && a <= c){
+//      ortaSon = a;
+// }
+// else{
+//   ortaSon = c;
+// }
+// console.log("O'rta Son : ", ortaSon);
 
-      //   }
+//if12-masala
+//  let a = 4;
+//  let b = 6;
+//  let c = 8;
+//   if (a <= b && a <= c) {
+//     console.log("Eng katta sonlar :", b, "va" , c);
 
-      //if13-masala
-      //  let a = 4;
-      //  let b = 6;
-      //  let c = 8;
-      //  if (a < b && b < c) {
-      //    a = a * 2;
-      //    b = b * 2;
-      //    c = c * 2;
-      //  } else {
-      //    a = -a;
-      //    b = -b;
-      //    c = -c;
-      //  }
-      //  console.log("a ning qiymati:", a);
-      //  console.log("b ning qiymati:", b);
-      //  console.log("c ning qiymati:", c);
+//   } else if(b <= a && b <= c) {
+//     console.log("Eng katta sonlar :", a, "va" , c);
 
+//   }else{
+//   console.log("Eng katta sonlar :", b, "va" , a);
 
-      //if14-masala
-      //  let a = 10;
-      //  let b = 9;
-      //  let c = 8;
-      //  if (a < b && b < c || a > b && b > c) {
-      //    a = a * 2;
-      //    b = b * 2;
-      //    c = c * 2;
-      //  } else {
-      //    a = -a;
-      //    b = -b;
-      //    c = -c;
-      //  }
-      //  console.log("a ning qiymati:", a);
-      //  console.log("b ning qiymati:", b);
-      //  console.log("c ning qiymati:", c);
+//   }
 
-      //if15-masala
-        // let a = 8;
-        // let b = 4;
-        // let c = 8;
-        // let d = 8;
-        // if (b === c && c === d ) {
-        //   console.log("Tartib raqami : 1");
-          
-        // } else if(a === c && c === d){
-        //           console.log("Tartib raqami : 2");
+//if13-masala
+//  let a = 4;
+//  let b = 6;
+//  let c = 8;
+//  if (a < b && b < c) {
+//    a = a * 2;
+//    b = b * 2;
+//    c = c * 2;
+//  } else {
+//    a = -a;
+//    b = -b;
+//    c = -c;
+//  }
+//  console.log("a ning qiymati:", a);
+//  console.log("b ning qiymati:", b);
+//  console.log("c ning qiymati:", c);
 
-        // }
-        //  else if(a === b && b === d){
-        //           console.log("Tartib raqami : 3");
+//if14-masala
+//  let a = 10;
+//  let b = 9;
+//  let c = 8;
+//  if (a < b && b < c || a > b && b > c) {
+//    a = a * 2;
+//    b = b * 2;
+//    c = c * 2;
+//  } else {
+//    a = -a;
+//    b = -b;
+//    c = -c;
+//  }
+//  console.log("a ning qiymati:", a);
+//  console.log("b ning qiymati:", b);
+//  console.log("c ning qiymati:", c);
 
-        // }else{
-        //   console.log("Tartib raqami : 4");
+//if15-masala
+// let a = 8;
+// let b = 4;
+// let c = 8;
+// let d = 8;
+// if (b === c && c === d ) {
+//   console.log("Tartib raqami : 1");
 
-        // }
+// } else if(a === c && c === d){
+//           console.log("Tartib raqami : 2");
 
-           //if15-masala
+// }
+//  else if(a === b && b === d){
+//           console.log("Tartib raqami : 3");
 
-          //  let x = 1;
-          //  let natija;
-          //  if (x <= 0) {
-          //    natija = -x
-          //  }
-          //  else if (x > 0 && x < 2) {
-          //   natija =  x**2;
-          //  }
-          //   else if (x >= 2) {
-          //     natija = 4;
-          //  }
-          //  console.log(`Funksiyani natijasi: ${natija}`);
+// }else{
+//   console.log("Tartib raqami : 4");
 
-      
-    //  let cards = document.getElementById("cards");
-     
-    //  for(let i = 1; i <= 15; i++){
-    //   cards.innerHTML +=`
-    //   <div class="card">
-    //     <h1>Salom dunyo</h1>
-    //     <p>Lorem ipsum dolor sit.</p>
-    //   </div>
-    //   `
-    //  }
+// }
 
+//if15-masala
 
+//  let x = 1;
+//  let natija;
+//  if (x <= 0) {
+//    natija = -x
+//  }
+//  else if (x > 0 && x < 2) {
+//   natija =  x**2;
+//  }
+//   else if (x >= 2) {
+//     natija = 4;
+//  }
+//  console.log(`Funksiyani natijasi: ${natija}`);
 
+//  let cards = document.getElementById("cards");
 
+//  for(let i = 1; i <= 15; i++){
+//   cards.innerHTML +=`
+//   <div class="card">
+//     <h1>Salom dunyo</h1>
+//     <p>Lorem ipsum dolor sit.</p>
+//   </div>
+//   `
+//  }
 
+//﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALAR
 
+//For1v
 
-  //﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALAR
-        
+// let n = 12;
+// let k = 9;
+// for(let i = 1; i <= n; i++){
+//   console.log(k);
 
-  //For1v
+// }
 
-  // let n = 12;
-  // let k = 9;
-  // for(let i = 1; i <= n; i++){
-  //   console.log(k);
-    
-  // }
+//For2v
 
-  //For2v
+// let narx = 3000;
+// for(let i = 1; i <= 10; i++){
+//   console.log(i + "." + "kg = "  + (i * narx));
 
-  // let narx = 3000;
-  // for(let i = 1; i <= 10; i++){
-  //   console.log(i + "." + "kg = "  + (i * narx));
-    
-  // }
+// }
 
-   //For3v
-  //  let n = 3;
-  //  let S = 0;
-  //  for(let i = n; i <= 2 * n; i++){
-  //   S = S + (i ** 2);
-  //  }
-  //  console.log("Yig;indi (S) :", S);
-   
+//For3v
+//  let n = 3;
+//  let S = 0;
+//  for(let i = n; i <= 2 * n; i++){
+//   S = S + (i ** 2);
+//  }
+//  console.log("Yig;indi (S) :", S);
 
-   //For4v
+//For4v
 
-  //  let N = 5;
-  //  let S = 0
-  //  for(let i = 1; i <= N; i++){
-  //    let natija =i ** (N- i + 1);
-   
-  //   S = S + natija;
-  //  }
-  //   console.log("yig'indi S :", S);
+//  let N = 5;
+//  let S = 0
+//  for(let i = 1; i <= N; i++){
+//    let natija =i ** (N- i + 1);
 
+//   S = S + natija;
+//  }
+//   console.log("yig'indi S :", S);
 
-  //For5v
-  // let a = 2;
-  // let b = 10;
-  // for(let i = a; i <= b ; i++){
-  //  for(let son = 1 ; son <=i; son++){
-  //   console.log(i);
-    
-  //  }
-  //   }
-   
-    
-  
-  //For6v
-  // let n = 125;
-  // for(let i = 1; i <= n; i++ ){
-  //   if (n % i === 0) {
-  //     console.log(i);
-      
-  //   }
-  // }
-  //1while
-  // let n = 4;
-  // let k = 3;
-  // while (let i = 1) {
-    
-  // }
-  
+//For5v
+// let a = 2;
+// let b = 10;
+// for(let i = a; i <= b ; i++){
+//  for(let son = 1 ; son <=i; son++){
+//   console.log(i);
+
+//  }
+//   }
+
+//For6v
+// let n = 125;
+// for(let i = 1; i <= n; i++ ){
+//   if (n % i === 0) {
+//     console.log(i);
+
+//   }
+// }
+//1while
+// let n = 4;
+// let k = 3;
+// while (let i = 1) {
+
+// }
+
 //﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALA
-
 
 //Func1.
 // function restange(a, b){
 //   let yuza  = a * b;
 //   let piremetr = 2 * (a + b);
-  
-//   return yuza + " "+ piremetr;  
+
+//   return yuza + " "+ piremetr;
 
 // }
 // console.log(restange(6, 9));
@@ -793,7 +749,7 @@
 // function  triangle(a){
 //   let yuza = Math.trunc((a ** 2 * Math.sqrt(3)) / 4);
 //   let piremetri = 3 * a;
-//   return{ yuza, piremetri}; 
+//   return{ yuza, piremetri};
 // }
 // console.log(triangle(6));
 
@@ -808,7 +764,7 @@
 // console.log(sum(7));
 // console.log(sum(27));
 
-//Func4. 
+//Func4.
 //  function isSquare(k){
 //   let a = Math.sqrt(k);
 //   if( a % 1 === 0){
@@ -819,59 +775,54 @@
 
 //  }
 //  console.log(isSquare(10));
-  //  function isSquare(k){
-  //   let a = Math.sqrt(k);
-  //   return Number.isInteger(a);
-  //  }
-  //  console.log(isSquare(10));
-      
+//  function isSquare(k){
+//   let a = Math.sqrt(k);
+//   return Number.isInteger(a);
+//  }
+//  console.log(isSquare(10));
 
-  //Func5
-   
-  // function digitCount(k){
-  //  return String(k).length;
-  // }
-  // console.log(  digitCount(8791));
-  // console.log( typeof digitCount(8791));
-  
+//Func5
 
-  //Func6
+// function digitCount(k){
+//  return String(k).length;
+// }
+// console.log(  digitCount(8791));
+// console.log( typeof digitCount(8791));
 
-  // function getDigitSum(n){
-  //   let son = String(n);
-  //   let sum = 0;
-  //   for(let i = 0; i < son.length; i++){
-  //     sum = sum + Number(son[i]);
-  //   }
-  //   return sum;
-  // }
-  // console.log(getDigitSum (456) );
-    
+//Func6
 
-  // function raqamQosh(n){
-  //   let sum = 0;
-  //   while (n > 0) {
-  //     sum += n % 10;
-  //     n = Math.trunc(n / 10);
-  //   }
-  //   return sum;
-  // }
-  // console.log(raqamQosh(918));
-  
-    //Func7  va Func8ni tushunmadimmmmmmmmm
+// function getDigitSum(n){
+//   let son = String(n);
+//   let sum = 0;
+//   for(let i = 0; i < son.length; i++){
+//     sum = sum + Number(son[i]);
+//   }
+//   return sum;
+// }
+// console.log(getDigitSum (456) );
 
+// function raqamQosh(n){
+//   let sum = 0;
+//   while (n > 0) {
+//     sum += n % 10;
+//     n = Math.trunc(n / 10);
+//   }
+//   return sum;
+// }
+// console.log(raqamQosh(918));
 
-    // Uyga vazifa
+//Func7  va Func8ni tushunmadimmmmmmmmm
 
-    //Func1.
+// Uyga vazifa
 
-    // function power(a, n){
-    //  return a ** n;
-    // }
-    // console.log(power(3, 5));
-    
+//Func1.
 
-   //Func2.
+// function power(a, n){
+//  return a ** n;
+// }
+// console.log(power(3, 5));
+
+//Func2.
 
 //  function  mean(a, b){
 //   let c = (a + b) / 2;
@@ -879,46 +830,45 @@
 //   return{c, d};
 //  }
 //  console.log(mean(12, 48));
- 
-    //Func3.
-    // function sign(n){
-    // if (n > 0) {
-    //   return 1;
-    // }else if(n < 0){
-    //   return -1;
-    // }else{
-    //   return 0;
-    // }
-    // }
-    // console.log(sign(10));
-    // console.log(sign(-10));
-    // console.log(sign(0));
-    
 
-     //Func4.
-    //  function numberOfRoots(A, B, C){
-    //   let d = B ** 2 - 4 * A * C;
-    //   if (d > 0) {
-    //     return 2;
-    //   } else if(d === 0){
-    //     return 1;
-    //   }else{
-    //     return 0;
-    //   }
-     
-    //  }
-    //  console.log(numberOfRoots (1, -6, 9));
-    
-         //Func5.
+//Func3.
+// function sign(n){
+// if (n > 0) {
+//   return 1;
+// }else if(n < 0){
+//   return -1;
+// }else{
+//   return 0;
+// }
+// }
+// console.log(sign(10));
+// console.log(sign(-10));
+// console.log(sign(0));
 
-        //  function areaCircle(R){
-        //   let PI = 3.14;
-        //  let S = Math.trunc(PI * R ** 2);
-        //  return S;
-        //  }
-        //  console.log(areaCircle(4));
-         
- //Func6.
+//Func4.
+//  function numberOfRoots(A, B, C){
+//   let d = B ** 2 - 4 * A * C;
+//   if (d > 0) {
+//     return 2;
+//   } else if(d === 0){
+//     return 1;
+//   }else{
+//     return 0;
+//   }
+
+//  }
+//  console.log(numberOfRoots (1, -6, 9));
+
+//Func5.
+
+//  function areaCircle(R){
+//   let PI = 3.14;
+//  let S = Math.trunc(PI * R ** 2);
+//  return S;
+//  }
+//  console.log(areaCircle(4));
+
+//Func6.
 //  function  sumRange(A, B) {
 
 //   if (A > B) {
@@ -932,147 +882,142 @@
 //  }
 //  console.log(sumRange(8, 10));
 
-  //Func7
-  // function  calc(A, B, S){
-  //   if (S === "-") {
-  //     return A - B;
-  //   }else if(S === "+"){
-  //     return A + B;
-  //   }else if(S === "*"){
-  //     return A * B;
-  //   }
-  //   else if(S === "/"){
-  //     return A / B;
-  //   }else{
-  //     return 0;
-  //   }
-  // }
-  // console.log(calc(10, 15,"*"));
-  // console.log(calc(7, 8,"+"));
-  // console.log(calc(10, 15,"%"));
-  
-  //Func8
-  // function  isEven(K){
-  //  if (K % 2 === 0) {
-  //    return true;
-  //  } else {
-  //   return false
-  //  }
-  // }
-  // console.log(isEven(10));
-  
-  //  function  isEven(K){
-  //   return K % 2 === 0;
-  //  }
-  //  console.log(isEven(10));
-  //  console.log(isEven(3));
-   
-  //Func9
+//Func7
+// function  calc(A, B, S){
+//   if (S === "-") {
+//     return A - B;
+//   }else if(S === "+"){
+//     return A + B;
+//   }else if(S === "*"){
+//     return A * B;
+//   }
+//   else if(S === "/"){
+//     return A / B;
+//   }else{
+//     return 0;
+//   }
+// }
+// console.log(calc(10, 15,"*"));
+// console.log(calc(7, 8,"+"));
+// console.log(calc(10, 15,"%"));
 
-  // function sortABC(a, b, c){
-  //  let min = Math.min(a, b, c);
-  //  let max = Math.max(a, b, c);
-  //  let mid = a + b + c - min - max;
-  //  return [min, mid, max]
-  // }
-  // console.log(sortABC(10, 5, 8));
-  
+//Func8
+// function  isEven(K){
+//  if (K % 2 === 0) {
+//    return true;
+//  } else {
+//   return false
+//  }
+// }
+// console.log(isEven(10));
 
-  //Func10.
-  //  function isPowerN(K, N){
-  //   let son = 1;
-  //   while (son < K) {
-  //     son = son * N;
-  //   }
-  //    return son === K;
-  //  }
-  //  console.log( isPowerN(8, 10));
-  //  console.log( isPowerN(64, 8));
-  //  console.log( isPowerN(27, 3));
-   
-   //Func11.
-  //  function  isPrime(N){
-  //   return N % 2 !== 0;
-  //  }
-  //  console.log(isPrime(7) );
-  //  function  isPrime(N){
-  //   if (N % 2 !== 0) {
-  //     return true;
-  //   } else {
-  //     return false;
-  //   }
-  //  }
-  //  console.log(isPrime(7) );
-  //  console.log(isPrime(12) );
-   
- 
- 
-   //Func12.
+//  function  isEven(K){
+//   return K % 2 === 0;
+//  }
+//  console.log(isEven(10));
+//  console.log(isEven(3));
 
-  //  function isPrime(k){
-  //   if(k <= 1){
-  //     return false;
-  //   }
-  //   for(let i = 2; i < k; i++){
-  //     if(k % i === 0){
-  //       return false;
-  //     }
-  //   }
-  //   return true;
-  //  }
-  //  console.log(isPrime(5));
-  //  function numberOfPrime(N){
-  //   let son = 0;
-  //    for(let i = 2; i < N; i++){
-  //     if(isPrime(i) === true){
-  //       son++;
-  //     }
-  //    }
-  //    return son;
-  //  }
-  //  console.log(numberOfPrime(16));
-   
+//Func9
 
-   //Func13
-  //   function digitilcount(K){
-  //     let son = 0;
-  //     while (K > 0) {
-  //       K = Math.floor(K /10);
-  //       son++;
-  //     }
-  //     return son;
-  //   }
-  //  function digitNth(K, N) {
-  //   let uzunlik = digitilcount(K);
-  //    if (uzunlik < 0 ) {
-  //     return -1;
-  //    }
-  //    let ochir = uzunlik - N;
-  //    for(let i = 0; i < ochir; i++){
-  //     K = Math.floor(K / 10);
-  //    }
-  //    return K %  10;
-  //  }
-  //  console.log( digitNth(105782, 5) );
-  //  console.log(digitNth(1057, 5) );
-   
-   // Array masalalari
+// function sortABC(a, b, c){
+//  let min = Math.min(a, b, c);
+//  let max = Math.max(a, b, c);
+//  let mid = a + b + c - min - max;
+//  return [min, mid, max]
+// }
+// console.log(sortABC(10, 5, 8));
 
+//Func10.
+//  function isPowerN(K, N){
+//   let son = 1;
+//   while (son < K) {
+//     son = son * N;
+//   }
+//    return son === K;
+//  }
+//  console.log( isPowerN(8, 10));
+//  console.log( isPowerN(64, 8));
+//  console.log( isPowerN(27, 3));
 
-   //1
-  //  let users =[
-  //   {name:"Ali", age: 17},
-  //   {name:"Vali", age: 22},
-  //   {name:"Sardor", age: 25}
-  // ];
-  // for(let i = 0; i < users.length; i++){
-  //  if(users[i].age >= 18){
-  //   console.log(`${users[i].name}:  ${users[i].age} yosh`);
-    
-  //  }
-  // }
-   
-  //2.
+//Func11.
+//  function  isPrime(N){
+//   return N % 2 !== 0;
+//  }
+//  console.log(isPrime(7) );
+//  function  isPrime(N){
+//   if (N % 2 !== 0) {
+//     return true;
+//   } else {
+//     return false;
+//   }
+//  }
+//  console.log(isPrime(7) );
+//  console.log(isPrime(12) );
+
+//Func12.
+
+//  function isPrime(k){
+//   if(k <= 1){
+//     return false;
+//   }
+//   for(let i = 2; i < k; i++){
+//     if(k % i === 0){
+//       return false;
+//     }
+//   }
+//   return true;
+//  }
+//  console.log(isPrime(5));
+//  function numberOfPrime(N){
+//   let son = 0;
+//    for(let i = 2; i < N; i++){
+//     if(isPrime(i) === true){
+//       son++;
+//     }
+//    }
+//    return son;
+//  }
+//  console.log(numberOfPrime(16));
+
+//Func13
+//   function digitilcount(K){
+//     let son = 0;
+//     while (K > 0) {
+//       K = Math.floor(K /10);
+//       son++;
+//     }
+//     return son;
+//   }
+//  function digitNth(K, N) {
+//   let uzunlik = digitilcount(K);
+//    if (uzunlik < 0 ) {
+//     return -1;
+//    }
+//    let ochir = uzunlik - N;
+//    for(let i = 0; i < ochir; i++){
+//     K = Math.floor(K / 10);
+//    }
+//    return K %  10;
+//  }
+//  console.log( digitNth(105782, 5) );
+//  console.log(digitNth(1057, 5) );
+
+// Array masalalari
+
+//1
+//  let users =[
+//   {name:"Ali", age: 17},
+//   {name:"Vali", age: 22},
+//   {name:"Sardor", age: 25}
+// ];
+// for(let i = 0; i < users.length; i++){
+//  if(users[i].age >= 18){
+//   console.log(`${users[i].name}:  ${users[i].age} yosh`);
+
+//  }
+// }
+
+//2.
 //   let prices = [100000, 250000, 5000000, 7500000];
 //   let sum = 0;
 //   for(let i = 0; i < prices.length; i++){
@@ -1080,56 +1025,55 @@
 //  sum += hisob
 //  console.log(hisob);
 //   }
-  
-  //3.
-  // let numbers = [12, 85, 34, 100, 67, 23, 90, 45];
-  // numbers.sort((a , b) => a - b);
-  // for(let i = 0; i < numbers.length; i++){
-  //   if (numbers[i] >= 50) {
-  //     console.log(`${numbers[i]}`);
-      
-  //   }
-  
-  // }
 
-  //4.
-  // let product =[
-  //   {name: "Laptop" , price: 800},
-  //   {name: "Phone" , price: 500},
-  // ]
-  // let sum = 0;
-  // for(let i = 0; i < product.length;i++ ){
-  //  sum += product[i].price
-  
-   
-  // }
-  //  console.log(sum);
+//3.
+// let numbers = [12, 85, 34, 100, 67, 23, 90, 45];
+// numbers.sort((a , b) => a - b);
+// for(let i = 0; i < numbers.length; i++){
+//   if (numbers[i] >= 50) {
+//     console.log(`${numbers[i]}`);
 
-  //5.
+//   }
 
-  // let users =[
-  //    { id: 1, name:"Ali", age: 20},
-  //    { id: 2, name:"Vali", age: 25},
-    
-  //  ];
-  //  for(let i = 0; i < users.length; i++){
-  //   if(users[i].age >= 25){
-  //    console.log(` id:${ users[i].id} ${users[i].name} ${users[i].age} yosh.`);
-  //   }
-  //   }
+// }
 
-  // let A = 4;
-  // console.log(`${A > 0}, musbat` ); //true
-  
-  // console.log( `${A % 2 === 0} juft son`); //true
-  // let a = 4;
-  // let b = 6;
-  // console.log( a > 2 && b <= 3); //false
-  // let c = 5;
-  // let d = 3;
-  // let g = 8;
-  // console.log(c <= d && d <= g);// false
-  
+//4.
+// let product =[
+//   {name: "Laptop" , price: 800},
+//   {name: "Phone" , price: 500},
+// ]
+// let sum = 0;
+// for(let i = 0; i < product.length;i++ ){
+//  sum += product[i].price
+
+// }
+//  console.log(sum);
+
+//5.
+
+// let users =[
+//    { id: 1, name:"Ali", age: 20},
+//    { id: 2, name:"Vali", age: 25},
+
+//  ];
+//  for(let i = 0; i < users.length; i++){
+//   if(users[i].age >= 25){
+//    console.log(` id:${ users[i].id} ${users[i].name} ${users[i].age} yosh.`);
+//   }
+//   }
+
+// let A = 4;
+// console.log(`${A > 0}, musbat` ); //true
+
+// console.log( `${A % 2 === 0} juft son`); //true
+// let a = 4;
+// let b = 6;
+// console.log( a > 2 && b <= 3); //false
+// let c = 5;
+// let d = 3;
+// let g = 8;
+// console.log(c <= d && d <= g);// false
+
 // 6.
 // let numbers = [10, 20, 150, 40, 120, 50, -110];
 // for(let i = 0; i < numbers.length; i++){
@@ -1138,7 +1082,6 @@
 //           console.log(`${numbers[i]}`);
 //     }
 
-    
 //   }
 // }
 
@@ -1164,14 +1107,14 @@
 // let numbers = [12, 15, 20, 33, 40, 55, 60];
 // let sum = 0;
 // for(let i = 0; i < numbers.length; i++){
- 
+
 //   if (numbers[i] % 2 === 0) {
 //     console.log(`Juft sonlar: ${numbers[i]}`);
-    
+
 //      sum += numbers[i];
-    
+
 //   }
-   
+
 // }
 //  console.log(sum);
 
@@ -1195,7 +1138,7 @@
 // for(let i = 0; i < products.length; i++){
 //  if (products[i].price >= 100000) {
 //   console.log(products[i]);
-  
+
 //   sum += products[i].price
 //  }
 // }
@@ -1213,7 +1156,6 @@
 //   console.log(` 10 dan katta sonlar : ${number[i]}`);
 // }
 // }
-
 
 //14.
 // let fruits = ['apple', 'orange','banana', 'apple', 'banana', 'apple'];
@@ -1252,7 +1194,6 @@
 // b[4] = b[4].split("").reverse().join("");
 // console.log(b[4]);
 
-
 //STRING Masalalari
 
 // 1-masala
@@ -1271,7 +1212,7 @@
 // let lastname = "Valiyev";
 // let user = `${firstName} ${lastname}`;
 // console.log(user);
- 
+
 // // 4-masala
 
 // let text = " Frontend Developer ";
@@ -1279,94 +1220,75 @@
 // let joy = text.trim();
 // console.log(joy.length);
 
-
 // 5-masala
 // let text = "Javascript";
 // let chap = text.at(0);
 // let ong = text.at(-1);
 // console.log(`${chap}${ong}`);
 
-
 // 6-masala
 // let text ="javascript";
 // let name = text.replaceAll("a", "@");
 // console.log(name);
-
 
 // 7-masala
 // let text = "Programming";
 // let name = text.slice(0, 5);
 // console.log(name);
 
-
-
 // 8-masala
 // let text = "Developer";
 // let name = text.slice(-4);
 // console.log(name);
-
 
 // 9-masala
 // let text ="I love Javascript programming";
 // let name = text.includes("Javascript");
 // console.log(name);
 
-
-
 // 10-masala
 // let text = "  Hello Word  ";
 // console.log(text.length);
 // console.log(text.trim().length);
 
-
 // 11-masala
 // let text = "I am learning Javascript";
 // console.log(text.length);
-
-
 
 // 12-masala
 // let text = "Hello";
 // let name = text.split("").reverse().join("");
 // console.log(name);
 
-
 // 13-masala
 // let text = "javascript is very interexting";
 // let name =text[0].toLocaleUpperCase() + text.slice(1);
 // console.log(name);
 
-
 // 14-masala
 // let email = "student@gmail.com";
 // console.log(email.slice(0, 7));
-
-
 
 // 15-masala
 // let text = "javascript programming";
 // let name = text.split("a").length-1;
 //   console.log(name);
-  
 
 // 16-masala
 // let phone = "+99s901234567";
 // let tel = phone.slice(-4);
 // console.log(tel);
 
-
 // 17-masala
 // let text = "frontend is good, frontend easy";
 // let name = text.replaceAll("frontend", "developer");
 // console.log(name);
-
 
 // 18-masala
 // let text = "level";
 // let name = text.split("").reverse().join("");
 // let plaindrom = text === name;
 // console.log(plaindrom);
-
 
 // 19-masala
 // let text = "I am learning JavaScript programming";
@@ -1379,17 +1301,14 @@
 // }
 // console.log(uzun);
 
-
-
 // 20-masala
 // let ism = "Ali";
 // if (ism.length < 3) {
 //   console.log(`${ism} : Ism juda qisqa`);
-  
+
 // }else{
 //     console.log(`${ism} : Ism qabul qilindi`)
 // }
-
 
 // Objectlar:
 
@@ -1403,7 +1322,7 @@
 //   school(){
 //     return `${2026 - this.age + 8} - ${2026 - this.age + 17}`
 //   }
-  
+
 // }
 // let {firstname: a, lastname: b, age:c} =studentInfo;
 // console.log(studentInfo.years());
@@ -1446,11 +1365,9 @@
 //         if(el.price){
 
 //             sum += el.price
-           
-            
+
 //         }
 
-        
 //     }
 //     return sum
 // } console.log(getAllSum());
@@ -1478,7 +1395,7 @@
 //     }else if (student.percent >= 60 && student.percent < 70) {
 //       studentGrade = 3;
 //     }
-    
+
 //   return{...student, grade: studentGrade}
 //   })
 //   const filteredStudents = gradedStudents.filter((student) => student.grade === grade);
@@ -1489,7 +1406,6 @@
 // console.log(getNamesByGrade(students, 4))
 // console.log(getNamesByGrade(students, 3))
 
-
 //  2-Masala
 // const animals = ['dog', 'chicken', 'cat', 'dog', 'chicken', 'chicken', 'rabbit'];
 // const animalRed = animals.reduce((a, b)=>{
@@ -1497,7 +1413,6 @@
 //   return a
 // }, {})
 // console.log(animalRed);
-
 
 //  3-Masala
 // const sonlar = [1, 2, 3, 4, 5, 6];
@@ -1511,13 +1426,11 @@
 // console.log(result);
 // console.log(results);
 
-
 //  5-Masala
 // const matn = 'George Raymond Richard Martin';
 // const ism = matn.split(' ').map((son) => son[0]).join('');
 
 // console.log(ism);
-
 
 //  6-Masala
 //const user =[
@@ -1533,7 +1446,6 @@
 // const result = engKatta - engYosh;
 // console.log(result);
 
-
 //  7-Masala
 
 // const number = [2, 45, 78, 66, 91, 10, 33, 24, 31, 97, 88];
@@ -1541,7 +1453,6 @@
 // const toq = number.filter((son) => son % 2 !== 0);
 // console.log(` Juft sonlar: ${juft}`);
 // console.log(` Toq sonlar: ${toq}`);
-
 
 //  8-Masala
 
@@ -1553,7 +1464,6 @@
 //   return a;
 // },[])
 // console.log(number);
-
 
 // 9-Masala
 /*let products = [
@@ -1574,7 +1484,6 @@ console.log("By Price:", byPrice);
 console.log("By Rating:", byRating);
 console.log("By Discount:", byDiscount);*/
 
-
 // 10-Masala
 // let products = [
 //   { id: 6, name: "Smarthpone", price: 12000, rating: 4.5, discount: 20 },
@@ -1586,7 +1495,6 @@ console.log("By Discount:", byDiscount);*/
 
 // const byRating =[...products].sort((a, b) => b.rating - a.rating)[0];
 // console.log(byRating);
-
 
 // 11-Masala
 /*let products = [
@@ -1610,7 +1518,6 @@ console.log(byPrice);*/
 const byPrice =[...products].reduce((a, b) => a + b.price, 0);
 console.log(byPrice);*/
 
-
 // 13-Masala
 /*let products = [
   { id: 6, name: "Smarthpone", price: 12000, rating: 4.5, discount: 20 },
@@ -1631,7 +1538,6 @@ console.log(byName);*/
 // ];
 // const byId = [...products].find((a) => a.id === 5)?.name;
 // console.log(byId);
-
 
 // 14-Masala
 // let products = [
@@ -1678,7 +1584,6 @@ console.log(byName);*/
 //  const names = 'SalomDunyo';
 //  const soz = names.split('').every((a)=> /[a-zA-Z]/.test(a));
 //  console.log(soz);
-  
 
 // 17-masala
 
@@ -1703,7 +1608,6 @@ console.log(getTruthyFalsy());*/
 // const names = "Men Abdulaziz Programmerman";
 // const ism = names.split('').some((a) => a === " ");
 // console.log(ism);
-  
 
 //20-masala
 
@@ -1716,7 +1620,6 @@ console.log(getTruthyFalsy());*/
 const son = Object.entries(number).map((a) => a.join(""))
 console.log(son);*/
 
-
 // 21-masala
 // function digitSum(n) {
 //   if (n === 0) {
@@ -1727,7 +1630,6 @@ console.log(son);*/
 //   return oxiri + digitSum(qolgan)
 // }
 // console.log(digitSum(1234));
-
 
 // 22-masala
 
@@ -1751,8 +1653,6 @@ const byPuplis = pupils.map((item) =>{
 })
 console.log(byPuplis);*/
 
-
-
 // 23-masala
 
 // const pupils = [
@@ -1766,12 +1666,11 @@ console.log(byPuplis);*/
 // const byGrade = pupils.map((item)=>{
 //   const grade = item.protcent >= 90 ? 5 : item.protcent >= 80 ? 4 : item.protcent >= 70 ? 3 : 2;
 //   return{
-//     ...item, 
+//     ...item,
 //     grade,
 //   }
 // })
 // console.log(byGrade);
-
 
 // 24-masala
 /*const pupils = [
@@ -1788,8 +1687,6 @@ const  byPuplis = pupils.map((item) =>({
   isPassaed: item.protcent >= 70,
 }));
 console.log(byPuplis);*/
-
-
 
 /*const pupils = [
   { name: "Elbek", protcent: 95 },
@@ -1828,13 +1725,13 @@ for(let i = 1; i <= n; i++){
 //  let kg = i / 10;
 //   console.log(`${kg} kg = ${kg * konfet}so'm `);
 // }
- 
+
 //For3-masala
 // let n = 6;
 // let S = 0
 // for(let i = n; i <= 2 * n; i++){
 // S += i * i;
- 
+
 // }
 // console.log(S);
 
@@ -1846,10 +1743,9 @@ for(let i = 1; i <= n; i++){
 //  }
 //  console.log(S);
 
-
 // function show(get){
 //   console.log(get);
-  
+
 //   if(get === 5){
 //     return ;
 //   }
@@ -1861,7 +1757,7 @@ for(let i = 1; i <= n; i++){
 //   let name = 'Mahliyo';
 //   function inner(){
 //     console.log(name);
-    
+
 //   }inner();
 // }get()
 
@@ -1879,33 +1775,31 @@ for(let i = 1; i <= n; i++){
 // user.firstName = "Sitora";
 // console.log(user.fulname);
 
-
-
 /// For masalalari
 
-// 1masala 
+// 1masala
 // let k = 4;
 // let n = 6;
 // for(let i = 1 ; i <= n; i++){
 //   console.log(k);
-  
+
 // }
 
-// 2masala 
+// 2masala
 // let konfet = 1000;
 // for(let i = 1; i<= 10; i++){
 //   let kg = i / konfet;
 //   console.log(`${kg} kg =  ${kg * konfet} so'm`);
-  
+
 // }
 
-// 3masala 
+// 3masala
 // let n = 8;
 // let S = 0
 // for(let i = n; i <= 2 * n; i++){
 //  S += i * i;
 //  console.log(S);
- 
+
 // }
 
 // 4masala
@@ -1927,7 +1821,7 @@ for(let i = 1; i <= n; i++){
 // for(let i = a; i <= b; i++){
 //   for(let j = 1; j <= i; i++){
 //    console.log(i);
-   
+
 //   }
 // }
 // }else{
@@ -1938,7 +1832,7 @@ for(let i = 1; i <= n; i++){
 // for(let i = 0; i <= 6; i++)
 //   if (i % 2 !== 0) {
 //       sum += i
- 
+
 //   console.log(sum);
 // }
 
@@ -1949,10 +1843,9 @@ for(let i = 1; i <= n; i++){
 //     count +=2;
 // }
 
-
 // for(let i = 0; i <= 10; i++){
 //   console.log(i);
-  
+
 // }
 
 // let son = 2;
@@ -1962,133 +1855,120 @@ for(let i = 1; i <= n; i++){
 // }
 //   console.log(son);
 
-
 //   let count = 2;
 
 // do {
 //   console.log(count);
 //   count++;
 // } while (count < 5)
-    
 
+// For va while masalalar to'plmi:
 
- // For va while masalalar to'plmi:
-
-// 1-masala 
+// 1-masala
 // let n = 2;
 // let k = 8;
 // for(let i = 1; i <= n; i++){
 //   console.log(k);
 // }
 
-
-// 2-masala 
+// 2-masala
 //  let konfet = 1000;
 //  for(let i = 1; i <= 10; i++){
 //   let kg = ((i / 10).toFixed(1));
 //    console.log(`${kg} kg = ${kg * konfet} so'm turadi`);
 //  }
 
- // 3-masala 
+// 3-masala
 //  let n = 2;
 //  let sum = 0;
 //  for(let i = n; i <= 2 * n; i++){
 //    sum += i * i;
 //  }
 //  console.log(sum);
- 
 
-
-//  // 4-masala 
+//  // 4-masala
 //  let N = 5;
 //  let sum = 0;
 //  for(let i = 1; i <= N; i++){
 //   sum +=  i **(N - i + 1)
 //  }
 //  console.log(sum);
- 
 
-//  // 5-masala 
+//  // 5-masala
 // let A = 2;
 // let B = 6;
 // for(let i = A; i <= B; i++){
 //   for(let j = 0; j < i; j++){
 //     console.log(i);
-    
+
 //   }
 // }
 
+// 6-masala
+// let n = 12;
+// for(let i = 1; i <= n; i++){
+//   if (n % i === 0) {
+//     console.log(i);
 
-  // 6-masala
-  // let n = 12;
-  // for(let i = 1; i <= n; i++){
-  //   if (n % i === 0) {
-  //     console.log(i);
-      
-  //   }
-  // }
+//   }
+// }
 
-  // while masalalari
+// while masalalari
 
-  // 1-masala
-  // let N = 17;
-  // let K = 5;
-  // let count = 0;
-  // while (N >= K) {
-  //   N = N - K;
-  //   count++;
-  // }
-  
+// 1-masala
+// let N = 17;
+// let K = 5;
+// let count = 0;
+// while (N >= K) {
+//   N = N - K;
+//   count++;
+// }
 
-   // 2-masala
-  //  let n = 128;
-  //  let k = 0
-  //  while (n > 1) {
-  //   n = n / 2;
-  //   k++;
-  //  }
-  //  console.log(k);
-   
+// 2-masala
+//  let n = 128;
+//  let k = 0
+//  while (n > 1) {
+//   n = n / 2;
+//   k++;
+//  }
+//  console.log(k);
 
-  // Uyga vazifa
+// Uyga vazifa
 
-  //1-masala
+//1-masala
 
-  // let a = 4;
-  // let b = 6;
-  // let count = 0;
-  // for(let i = a; i <= b; i++){
-  //   console.log(i);
-    
-  //   count++;
-  // }
-  // console.log(`Soni: ${count}`);
-  
+// let a = 4;
+// let b = 6;
+// let count = 0;
+// for(let i = a; i <= b; i++){
+//   console.log(i);
 
+//   count++;
+// }
+// console.log(`Soni: ${count}`);
 
-  //2-masala
+//2-masala
 
-  // let a = 4;
-  // let b = 6;
-  // let count = 0;
-  // for(let i = b; i >= a; i--){
-  //   console.log(i);
-    
-  //   count++;
-  // }
-  // console.log(`Soni: ${count}`);
-  
+// let a = 4;
+// let b = 6;
+// let count = 0;
+// for(let i = b; i >= a; i--){
+//   console.log(i);
 
-   //3-masala
-  //  let konfet = 1000;
-  //  for(let i = 1; i <= 10; i++){
-  //   console.log(`${i} kg = ${i * konfet}`);
-    
-  //  }
+//   count++;
+// }
+// console.log(`Soni: ${count}`);
 
-   //4-masala
-   let konfet = 1000;
-     for(let i = 1.2; i <= 2.01; i+=0.2){
-      let kg =Number(i.toFixed(1));
-     console.log(`${kg} kg = ${kg * konfet}`);
-   }
+//3-masala
+//  let konfet = 1000;
+//  for(let i = 1; i <= 10; i++){
+//   console.log(`${i} kg = ${i * konfet}`);
+
+//  }
+
+//4-masala
+// let konfet = 1000;
+// for (let i = 1.2; i <= 2.01; i += 0.2) {
+//   let kg = Number(i.toFixed(1));
+//   console.log(`${kg} kg = ${kg * konfet}`);
+// }
