@@ -1984,4 +1984,9 @@ for(let i = 1; i <= n; i++){
 
 // 2-masala 
  let konfet = 2000;
- for(let i = 1; i <= 10;)
+ for(let i = 1; i <= 10; i++){
+  let kg = i / konfet;
+   console.log(`${kg} kg = ${kg * konfet} so'm turadi`);
+ }
+
+ 
