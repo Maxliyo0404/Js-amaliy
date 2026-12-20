@@ -2130,3 +2130,39 @@ for(let i = 1; i <= n; i++){
 // }
 // console.log("Bo'luvchilar soni:", son);
 // console.log("Bo'luvchilar yig'indisi:", yigindi);
+
+
+//19-masala
+// let n = 7;
+// let boluvchi = 0;
+// for(let i = 1; i <= n; i++){
+// if (n % i === 0) {
+//   boluvchi++;
+//   console.log(i);
+// }
+// }
+// if (boluvchi === 2) {
+//   console.log(n + " - tub son");
+// } else {
+//   console.log(n + " - tub son emas");
+// }
+
+//20-masala
+// let N = 5;
+
+// for (let i = 1; i <= N; i++) {
+//   let qator = "";
+//   for (let j = 1; j <= i; j++) {
+//     qator += j + " "; 
+//   }
+//   console.log(qator.trim());
+// }
+
+//  while masalalari
+//1-masala
+// let a = 17;
+// let b = 5;
+// while (a >= b) {
+//   a -= b;
+// }
+// console.log("Bo'sh qismi:", a);
