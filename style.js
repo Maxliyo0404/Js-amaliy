@@ -1975,8 +1975,11 @@ for(let i = 1; i <= n; i++){
  // For va while masalalar to'plmi:
 
 // 1-masala 
-let n = 2;
-let k = 8;
-for(let i = 1; i <= n; i++){
-  console.log(k);
-}
+// let n = 2;
+// let k = 8;
+// for(let i = 1; i <= n; i++){
+//   console.log(k);
+// }
+
+
+// 2-masala 
