@@ -2038,3 +2038,6 @@ for(let i = 1; i <= n; i++){
   //   N = N - K;
   //   count++;
   // }
+
+   // 2-masala
+   let n = 128;
