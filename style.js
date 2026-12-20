@@ -2064,4 +2064,15 @@ for(let i = 1; i <= n; i++){
 //   }
 // console.log("Yig'indi S =", yigindi);
 
+
+//14-masala
+// let n = 4;
+// let factarial = 1;
+// let sum = 0;
+// for(let i = 1; i <= n; i++){
+// factarial *= i;
+// sum += factarial;
+// }
+// console.log("Yig'indi S =", sum);
+ 
  
