@@ -1979,5 +1979,4 @@ let n = 2;
 let k = 8;
 for(let i = 1; i <= n; i++){
   console.log(k);
-  
 }
