@@ -1994,3 +1994,12 @@ for(let i = 1; i <= n; i++){
 
 //  }
 //  console.log(sum)
+
+//7-masala
+ let a = 4;
+  let b = 8;
+  let sum = 1;
+  for(let i = a; i <= b; i++){
+     sum += i * i; 
+  }
+  console.log(sum)
