@@ -2011,4 +2011,9 @@ for(let i = 1; i <= n; i++){
 //  // 5-masala 
 let A = 2;
 let B = 6;
-for(let )
+for(let i = A; i <= B; i++){
+  for(let j = 0; j < i; i++){
+    console.log(i);
+    
+  }
+}
