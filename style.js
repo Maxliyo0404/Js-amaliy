@@ -2041,11 +2041,18 @@ for(let i = 1; i <= n; i++){
   
 
    // 2-masala
-   let n = 128;
-   let k = 0
-   while (n > 1) {
-    n = n / 2;
-    k++;
-   }
-   console.log(k);
+  //  let n = 128;
+  //  let k = 0
+  //  while (n > 1) {
+  //   n = n / 2;
+  //   k++;
+  //  }
+  //  console.log(k);
    
+
+  // Uyga vazifa
+
+  //1-masala
+
+  let a = 4;
+  let b = 6;
