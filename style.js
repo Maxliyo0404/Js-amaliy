@@ -2026,7 +2026,14 @@ for(let i = 1; i <= n; i++){
 //10-masala
   // let n = 4;
   // let sum = 0;
-  // for(let i = 1; i <= 2 * n - 1; i++){
+  // for(let i = 1; i <= 
+ 
+//12-masala
+  /*let n = 2;
+  let a = 6;
+  let daraja = 1;
+  for(let i = 1; i <= n; i++){
+  daraja *= a;2 * n - 1; i++){
   // sum += i;
   //  console.log(sum);
   // }
@@ -2039,13 +2046,6 @@ for(let i = 1; i <= n; i++){
   // sum *= a;
   //  console.log(sum);
   // }
- 
-//12-masala
-  /*let n = 2;
-  let a = 6;
-  let daraja = 1;
-  for(let i = 1; i <= n; i++){
-  daraja *= a;
    console.log(`${a}**${i} = ${daraja}`);
   }
   console.log(daraja);*/
@@ -2166,3 +2166,61 @@ for(let i = 1; i <= n; i++){
 //   a -= b;
 // }
 // console.log("Bo'sh qismi:", a);
+
+
+//2-masala
+//  let a = 17;
+//  let b = 5;
+//  let sum = 0
+//  while (a >= b) {
+//    a -= b;
+//    sum ++;
+//  }
+//  console.log("Joylashtirilgan kesmalar soni:", sum); 
+// console.log("Bo'sh qismi:", a);
+
+
+//3-masala
+//  let n = 27;
+//  let sum = 1
+//  while (sum < n) {
+//    sum *= 3;
+
+//  }
+// if (sum === n) {
+//   console.log("3 - ning darajasi");
+// } else {
+//   console.log("3 - ning darajasi emas");
+// }
+
+
+// let sum = 0;
+// for(let i = 0; i <= 10; i++){
+//   sum += i;
+//   console.log(sum);
+// }
+ 
+// let son = 4;
+// while(son <= 10) {
+//   console.log(son);
+  
+//   son += 1;
+// }
+// console.log(son);
+
+// let a = 2;
+// do{
+//   console.log(a);
+//   a++;
+// }while (a <= 10) {
+//   console.log(a);
+  
+// }
+
+
+let k = 4;
+let n = 8;
+for(let i = 1; i <= n; i++){
+  console.log(k);
+  
+}
