@@ -2221,3 +2221,6 @@ for(let i = 1; i <= n; i++){
 // 1-masala
 let A = 2;
 let B = 8;
+while (A >= B) {
+  sum 
+}
