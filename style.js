@@ -2238,14 +2238,14 @@ for(let i = 1; i <= n; i++){
 //  console.log(`Joylashtirish mumkin bo'lgan kesmalar soni = ${count}`);
 
 // 3-masala
-let n = 9;
-let daraja = 1;
-while (daraja < n) {
-  daraja *= 3;
-}
-if (daraja === n) {
-  console.log("3 - ning darajasi");
-} else {
-  console.log("3 - ning darajasi emas");
-}
+// let n = 9;
+// let daraja = 1;
+// while (daraja < n) {
+//   daraja *= 3;
+// }
+// if (daraja === n) {
+//   console.log("3 - ning darajasi");
+// } else {
+//   console.log("3 - ning darajasi emas");
+// }
 
