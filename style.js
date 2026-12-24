@@ -2275,10 +2275,10 @@ for(let i = 1; i <= n; i++){
 // 5-masala
 
  let n = 2624;
- let natija = 0;
- while (butun <= n) {
-   n -= m;
-   butun++;
+ let natija = "";
+ while (n > 0) {
+   let oxiriRaqam = n % 10
+   natija += oxiriRaqam
  }
  console.log(`Butun qism = ${butun}, Qoldiq = ${n}`);
 
