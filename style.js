@@ -2219,8 +2219,8 @@ for(let i = 1; i <= n; i++){
 
 // While masalalar
 // 1-masala
-let A = 18;
-let B = 6;
+let A = 19;
+let B = 2;
 while (A >= B) {
   A -= B;
 }
