@@ -2278,9 +2278,10 @@ for(let i = 1; i <= n; i++){
  let natija = "";
  while (n > 0) {
    let oxiriRaqam = n % 10
-   natija += oxiriRaqam
+   natija += oxiriRaqam;
+   n = Math.floor(n / 10)
  }
- console.log(`Butun qism = ${butun}, Qoldiq = ${n}`);
+ console.log(`natija = ${natija}`);
 
 
 // 5-masala
