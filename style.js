@@ -2290,10 +2290,11 @@ let yigindi = 0;
 let son = 0;
  while (n > 0) {
   let qoldiq = n % 10
-  
-  
+  yigindi += qoldiq
+  son++
+  n = Math.floor(n / 10);
  }
- .log(`Butun: ${butun} Qoldiq : ${qoldiq}`);
+console.log(`Raqamlar yig'indisi: ${yigindi}, Raqamlar soni: ${son}`);
 
 
 // 5-masala
