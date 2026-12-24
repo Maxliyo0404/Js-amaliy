@@ -2250,11 +2250,11 @@ for(let i = 1; i <= n; i++){
 // }
 
 // 4-masala
-let n = 26;
-let m = 4;
-let butun = 0;
-while (n >= m) {
-  n -= m;
-  butun++;
-}
-console.log(`Butun qism = ${butun}, Qoldiq = ${n}`);
+// let n = 26;
+// let m = 4;
+// let butun = 0;
+// while (n >= m) {
+//   n -= m;
+//   butun++;
+// }
+// console.log(`Butun qism = ${butun}, Qoldiq = ${n}`);
