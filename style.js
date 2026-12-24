@@ -2217,10 +2217,7 @@ for(let i = 1; i <= n; i++){
   
 // }
 
-
-let k = 4;
-let n = 8;
-for(let i = 1; i <= n; i++){
-  console.log(k);
-  
-}
+// While masalalar
+// 1-masala
+let A = 2;
+let B = 8;
