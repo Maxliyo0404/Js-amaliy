@@ -2315,7 +2315,6 @@ for(let i = 1; i <= n; i++){
 } else {
   console.log("2 raqami yo'q");
 }
- console.log(`Raqamlar yig'indisi: ${yigindi}, Raqamlar soni: ${son}`);
-
+ 
 
 // 7-masala
