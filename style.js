@@ -2307,10 +2307,14 @@ for(let i = 1; i <= n; i++){
   if (qoldiq === 2) {
     son = true;
     break;
-  } else {
-    
+  } 
+  n = Math.floor(n / 10);
   }
-  }
+  if (son) {
+  console.log("2 raqami bor");
+} else {
+  console.log("2 raqami yo'q");
+}
  console.log(`Raqamlar yig'indisi: ${yigindi}, Raqamlar soni: ${son}`);
 
 
