@@ -2240,8 +2240,8 @@ for(let i = 1; i <= n; i++){
 // 3-masala
 let n = 2;
 let daraja = 1;
-while (n >= 0) {
-  daraja += 3 * 3;
+while (daraja < n) {
+  daraja *= 3;
   daraja ++;
 }
-console.log(daraja);
+console.log();
