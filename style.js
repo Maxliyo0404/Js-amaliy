@@ -2300,6 +2300,24 @@ for(let i = 1; i <= n; i++){
 
 // 7-masala
 
+//   let n = 28;
+//  let son = false;
+//   while (n > 0) {
+//    let qoldiq = n % 10
+//   if (qoldiq === 2) {
+//     son = true;
+//     break;
+//   } 
+//   n = Math.floor(n / 10);
+//   }
+//   if (son) {
+//   console.log("2 raqami bor");
+// } else {
+//   console.log("2 raqami yo'q");
+// }
+ 
+// 8-masala
+
   let n = 28;
  let son = false;
   while (n > 0) {
