@@ -2297,4 +2297,16 @@ for(let i = 1; i <= n; i++){
 // console.log(`Raqamlar yig'indisi: ${yigindi}, Raqamlar soni: ${son}`);
 
 
-// 5-masala
+
+// 7-masala
+
+  let n = 28;
+ let son = false;
+  while (n > 0) {
+   let qoldiq = n % 10
+  
+  }
+ console.log(`Raqamlar yig'indisi: ${yigindi}, Raqamlar soni: ${son}`);
+
+
+// 7-masala
