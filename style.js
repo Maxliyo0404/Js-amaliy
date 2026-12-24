@@ -2304,7 +2304,12 @@ for(let i = 1; i <= n; i++){
  let son = false;
   while (n > 0) {
    let qoldiq = n % 10
-  
+  if (qoldiq === 2) {
+    son = true;
+    break;
+  } else {
+    
+  }
   }
  console.log(`Raqamlar yig'indisi: ${yigindi}, Raqamlar soni: ${son}`);
 
