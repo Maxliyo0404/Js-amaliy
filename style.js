@@ -2252,7 +2252,9 @@ for(let i = 1; i <= n; i++){
 // 4-masala
 let n = 28;
 let m = 4;
-let qoldiq = 1
+let butun = 0;
 while (n > m) {
-  qoldiq
+  n -= m;
+  butun++;
 }
+console.log(`Butun qism = ${butun}, Qoldiq = ${n}`);
