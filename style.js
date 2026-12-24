@@ -2219,8 +2219,9 @@ for(let i = 1; i <= n; i++){
 
 // While masalalar
 // 1-masala
-let A = 2;
-let B = 8;
+let A = 18;
+let B = 6;
 while (A >= B) {
-  sum 
+  A -= B;
 }
+console.log(`Bo'sh qisim = ${A}`);
