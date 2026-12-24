@@ -2274,14 +2274,28 @@ for(let i = 1; i <= n; i++){
 
 // 5-masala
 
- let n = 1359;
+ /*let n = 1359;
  let natija = "";
  while (n > 0) {
    let oxiriRaqam = n % 10
    natija += oxiriRaqam;
    n = Math.floor(n / 10)
  }
- console.log(`natija = ${natija}`);
+ console.log(`natija = ${natija}`);*/
+
+// 6-masala
+
+ let n = 22;
+let butun = 0;
+let qoldiq = 0;
+ while (n > 0) {
+  butun += n;
+  butun++;
+  qoldiq+= n;
+  qoldiq++
+  
+ }
+ console.log(`Butun: ${butun} Qoldiq : ${qoldiq}`);
 
 
 // 5-masala
