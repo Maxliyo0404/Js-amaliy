@@ -2235,4 +2235,4 @@ for(let i = 1; i <= n; i++){
    A -= B;
    count++;
  }
- console.log(`Bo'sh qisim = ${count}`);
+ console.log(`Joylashtirish mumkin bo'lgan kesmalar soni = ${count}`);
