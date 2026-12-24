@@ -2318,20 +2318,20 @@ for(let i = 1; i <= n; i++){
  
 // 8-masala
 
-  let n = 28;
- let son = false;
+  let n = 287;
+ let toq = false;
   while (n > 0) {
    let qoldiq = n % 10
-  if (qoldiq === 2) {
-    son = true;
+  if (qoldiq % 2 !== 0) {
+     toq = true;
     break;
   } 
   n = Math.floor(n / 10);
   }
-  if (son) {
-  console.log("2 raqami bor");
+  if (toq) {
+  console.log("Toq raqam bor");
 } else {
-  console.log("2 raqami yo'q");
+  console.log("Toq raqam yo'q");
 }
  
 
