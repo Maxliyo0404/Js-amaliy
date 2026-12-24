@@ -2238,7 +2238,7 @@ for(let i = 1; i <= n; i++){
 //  console.log(`Joylashtirish mumkin bo'lgan kesmalar soni = ${count}`);
 
 // 3-masala
-let n = 2;
+let n = 9;
 let daraja = 1;
 while (daraja < n) {
   daraja *= 3;
