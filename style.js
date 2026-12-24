@@ -2228,3 +2228,11 @@ for(let i = 1; i <= n; i++){
 
 
 // 2-masala
+ let A = 19;
+ let B = 2;
+ let count = 0
+ while (A >= B) {
+   A -= B;
+   count++;
+ }
+ console.log(`Bo'sh qisim = ${count}`);
