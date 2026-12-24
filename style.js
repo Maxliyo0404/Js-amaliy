@@ -2248,4 +2248,4 @@ if (daraja === n) {
 } else {
   console.log("3 - ning darajasi emas");
 }
-console.log();
+
