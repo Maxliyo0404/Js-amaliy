@@ -2286,16 +2286,14 @@ for(let i = 1; i <= n; i++){
 // 6-masala
 
  let n = 22;
-let butun = 0;
-let qoldiq = 0;
+let yigindi = 0;
+let son = 0;
  while (n > 0) {
-  butun += n;
-  butun++;
-  qoldiq+= n;
-  qoldiq++
+  let qoldiq = n % 10
+  
   
  }
- console.log(`Butun: ${butun} Qoldiq : ${qoldiq}`);
+ .log(`Butun: ${butun} Qoldiq : ${qoldiq}`);
 
 
 // 5-masala
