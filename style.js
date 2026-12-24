@@ -2318,21 +2318,21 @@ for(let i = 1; i <= n; i++){
  
 // 8-masala
 
-  let n = 287;
- let toq = false;
-  while (n > 0) {
-   let qoldiq = n % 10
-  if (qoldiq % 2 !== 0) {
-     toq = true;
-    break;
-  } 
-  n = Math.floor(n / 10);
-  }
-  if (toq) {
-  console.log("Toq raqam bor");
-} else {
-  console.log("Toq raqam yo'q");
-}
+//   let n = 287;
+//  let toq = false;
+//   while (n > 0) {
+//    let qoldiq = n % 10
+//   if (qoldiq % 2 !== 0) {
+//      toq = true;
+//     break;
+//   } 
+//   n = Math.floor(n / 10);
+//   }
+//   if (toq) {
+//   console.log("Toq raqam bor");
+// } else {
+//   console.log("Toq raqam yo'q");
+// }
  
 
 // 7-masala
