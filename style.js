@@ -2219,9 +2219,12 @@ for(let i = 1; i <= n; i++){
 
 // While masalalar
 // 1-masala
-let A = 19;
-let B = 2;
-while (A >= B) {
-  A -= B;
-}
-console.log(`Bo'sh qisim = ${A}`);
+// let A = 19;
+// let B = 2;
+// while (A >= B) {
+//   A -= B;
+// }
+// console.log(`Bo'sh qisim = ${A}`);
+
+
+// 2-masala
