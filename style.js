@@ -2242,6 +2242,10 @@ let n = 2;
 let daraja = 1;
 while (daraja < n) {
   daraja *= 3;
-  daraja ++;
+}
+if (daraja === n) {
+  console.log("3 - ning darajasi");
+} else {
+  console.log("3 - ning darajasi emas");
 }
 console.log();
