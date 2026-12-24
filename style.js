@@ -2274,7 +2274,7 @@ for(let i = 1; i <= n; i++){
 
 // 5-masala
 
- let n = 2624;
+ let n = 1359;
  let natija = "";
  while (n > 0) {
    let oxiriRaqam = n % 10
