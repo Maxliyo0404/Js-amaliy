@@ -2249,3 +2249,10 @@ for(let i = 1; i <= n; i++){
 //   console.log("3 - ning darajasi emas");
 // }
 
+// 4-masala
+let n = 28;
+let m = 4;
+let qoldiq = 1
+while (n > m) {
+  qoldiq
+}
