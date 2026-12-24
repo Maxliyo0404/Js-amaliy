@@ -2250,10 +2250,10 @@ for(let i = 1; i <= n; i++){
 // }
 
 // 4-masala
-let n = 28;
+let n = 26;
 let m = 4;
 let butun = 0;
-while (n > m) {
+while (n >= m) {
   n -= m;
   butun++;
 }
