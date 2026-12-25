@@ -2359,7 +2359,7 @@ while (i < n) {
     tubmi = false;  
     break;           
   }
-  i++;               // keyingi songa o'tamiz (3, 4, 5...)
+  i++;              
 }
 
 if (tubmi) {
