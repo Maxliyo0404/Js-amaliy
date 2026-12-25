@@ -2350,7 +2350,7 @@ for(let i = 1; i <= n; i++){
 // console.log(palindrommi); // true yoki false
 
 // 10 masala
-let n = 12;
+let n = 1;
 let tubmi = true; 
 let i = 2;       
 
