@@ -2337,7 +2337,7 @@ for(let i = 1; i <= n; i++){
 
 // 9-masala
 let n = 1345431;
-let aslSon = n;      // n o'zgarib ketgani uchun asl qiymatini saqlab qo'yamiz
+let aslSon = n;      
 let teskari = 0;
 
 while (n > 0) {
