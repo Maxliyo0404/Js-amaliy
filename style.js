@@ -2355,7 +2355,7 @@ let tubmi = true;
 let i = 2;       
 
 while (i < n) {
-  if (n % i === 0) { // agar qoldiqsiz bo'linsa
+  if (n % i === 0) { 
     tubmi = false;   // demak tub emas
     break;           // tekshirishni to'xtatamiz
   }
