@@ -2357,7 +2357,7 @@ let i = 2;
 while (i < n) {
   if (n % i === 0) { 
     tubmi = false;  
-    break;           // tekshirishni to'xtatamiz
+    break;           
   }
   i++;               // keyingi songa o'tamiz (3, 4, 5...)
 }
