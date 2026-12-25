@@ -2348,3 +2348,22 @@ for(let i = 1; i <= n; i++){
 
 // let palindrommi = aslSon === teskari;
 // console.log(palindrommi); // true yoki false
+
+// 10 masala
+let n = 13;
+let tubmi = true; // boshida "tub son" deb turamiz
+let i = 2;        // 2 dan boshlab bo'lib ko'ramiz
+
+while (i < n) {
+  if (n % i === 0) { // agar qoldiqsiz bo'linsa
+    tubmi = false;   // demak tub emas
+    break;           // tekshirishni to'xtatamiz
+  }
+  i++;               // keyingi songa o'tamiz (3, 4, 5...)
+}
+
+if (tubmi) {
+  console.log("Tub son");
+} else {
+  console.log("Tub son emas");
+}
