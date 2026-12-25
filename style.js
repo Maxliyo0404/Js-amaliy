@@ -2351,8 +2351,8 @@ for(let i = 1; i <= n; i++){
 
 // 10 masala
 let n = 13;
-let tubmi = true; // boshida "tub son" deb turamiz
-let i = 2;        // 2 dan boshlab bo'lib ko'ramiz
+let tubmi = true; 
+let i = 2;       
 
 while (i < n) {
   if (n % i === 0) { // agar qoldiqsiz bo'linsa
