@@ -2335,4 +2335,16 @@ for(let i = 1; i <= n; i++){
 // }
  
 
-// 7-masala
+// 9-masala
+let n = 1345431;
+let aslSon = n;      // n o'zgarib ketgani uchun asl qiymatini saqlab qo'yamiz
+let teskari = 0;
+
+while (n > 0) {
+  let qoldiq = n % 10;                  // oxirgi raqam
+  teskari = teskari * 10 + qoldiq;      // teskari songa qo'shish
+  n = Math.floor(n / 10);               // oxirgi raqamni olib tashlash
+}
+
+let palindrommi = aslSon === teskari;
+console.log(palindrommi); // true yoki false
