@@ -2425,3 +2425,6 @@ if (tubmi) {
 //  triangle(6)
 
 // Func3
+function  sum(n) {
+  
+}
