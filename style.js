@@ -2410,7 +2410,9 @@ if (tubmi) {
 
 // Func1
 function rectangle(a, b){
-  let 
+  let S = a * b;
+  let P = 2 * (a + b);
+  return(S, P);
 }
 console.log( rectangle(6, 9));
 
