@@ -2437,13 +2437,13 @@ if (tubmi) {
 // console.log(sum(10));
 
 // Func4
-function  isSquare (k) {
- if (k > 0) {
-  let ildiz = Math.sqrt(k);
-  return ildiz % 1 === 0
- } else {
-  return false
- }
-}
-console.log(isSquare(10)); 
-console.log(isSquare(25));
+// function  isSquare (k) {
+//  if (k > 0) {
+//   let ildiz = Math.sqrt(k);
+//   return ildiz % 1 === 0
+//  } else {
+//   return false
+//  }
+// }
+// console.log(isSquare(10)); 
+// console.log(isSquare(25));
