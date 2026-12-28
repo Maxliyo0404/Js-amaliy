@@ -2449,13 +2449,13 @@ if (tubmi) {
 // console.log(isSquare(25));
 
 
-// Func5
-function digitCount(k){
-  let count = 0;
-  while(k > 0) {
-    k = Math.floor(k / 10); 
-    count++;
-  } 
-  return count;
-}
-console.log(`Raqamlar soni = ${digitCount(8791)}`);
+// // Func5
+// function digitCount(k){
+//   let count = 0;
+//   while(k > 0) {
+//     k = Math.floor(k / 10); 
+//     count++;
+//   } 
+//   return count;
+// }
+// console.log(`Raqamlar soni = ${digitCount(8791)}`);
