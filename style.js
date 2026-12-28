@@ -2476,5 +2476,10 @@ if (tubmi) {
 function  timeToHMS(T){
  let H = Math.floor(T / 3600);
  let M = Math.floor((T % 3600) / 60);
+ let S = T % 60;
+ let HH = String(H).padStart(2, "0");
+ let  = String(H).padStart(2, "0");
+ let HH = String(H).padStart(2, "0");
+ 
 }
 console.log(timeToHMS(400));
