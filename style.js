@@ -2473,13 +2473,13 @@ if (tubmi) {
 // console.log(`Rqamlar yig'indisi ${getDigitSum(456)}`);
 
 //Func7
-function  timeToHMS(T){
- let H = Math.floor(T / 3600);
- let M = Math.floor((T % 3600) / 60);
- let S = T % 60;
- let HH = String(H).padStart(2, "0");
- let MM = String(M).padStart(2, "0");
- let TT = String(S).padStart(2, "0");
- return`${HH}:${MM}:${TT}`
-}
-console.log(timeToHMS(400));
+// function  timeToHMS(T){
+//  let H = Math.floor(T / 3600);
+//  let M = Math.floor((T % 3600) / 60);
+//  let S = T % 60;
+//  let HH = String(H).padStart(2, "0");
+//  let MM = String(M).padStart(2, "0");
+//  let TT = String(S).padStart(2, "0");
+//  return`${HH}:${MM}:${TT}`
+// }
+// console.log(timeToHMS(400));
