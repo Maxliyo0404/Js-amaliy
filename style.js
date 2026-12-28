@@ -2445,5 +2445,5 @@ function  isSquare (k) {
   return false
  }
 }
-isSquare(10) 
-isSquare(25)
+console.log(isSquare(10)); 
+console.log(isSquare(25));
