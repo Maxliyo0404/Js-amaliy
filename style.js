@@ -2499,3 +2499,7 @@ if (tubmi) {
   totals = (totals + 1) % 86400;
   return timeToHMS(totals);
  }
+incTime(0, 6, 40) => 00:06:41
+incTime(0, 6, 59) => 00:07:00
+incTime(1, 59, 59) => 02:00:00
+incTime(23, 59, 59) 
