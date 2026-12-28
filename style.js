@@ -2412,13 +2412,13 @@ if (tubmi) {
 // function rectangle(a, b){
 //   let S = a * b;
 //   let P = 2 * (a + b);
-//   console.log(`Yuzasi = ${S} Perimetri = ${P}`);
+//   console.log(`Yuzasi = ${S} \n Perimetri = ${P}`);
 // }
 // rectangle(6, 9);
 
-function triangle(a) {
-  let S = (Math.sqrt(3)/ 4) * (a ** 2);
-  let P = 3 * a;
-  console.log(`Yuzasi = ${S} Perimetri = ${P}`);
-}
- triangle(6)
+// function triangle(a) {
+//   let S = ((Math.sqrt(3)/ 4) * (a ** 2)).toFixed(2);
+//   let P = 3 * a;
+//   console.log(`Yuzasi = ${S} \n Perimetri = ${P}`);
+// }
+//  triangle(6)
