@@ -2409,11 +2409,11 @@ if (tubmi) {
 //﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALAR
 
 // Func1
-function rectangle(a, b){
-  let S = a * b;
-  let P = 2 * (a + b);
-  console.log(`Yuzasi = ${S} Perimetri = ${P}`);
-}
-rectangle(6, 9);
+// function rectangle(a, b){
+//   let S = a * b;
+//   let P = 2 * (a + b);
+//   console.log(`Yuzasi = ${S} Perimetri = ${P}`);
+// }
+// rectangle(6, 9);
 
 
