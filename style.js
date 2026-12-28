@@ -2458,4 +2458,4 @@ function digitCount(k){
   } 
   return count;
 }
-console.log(digitCount(8791));
+console.log(`Raqamlar soni = ${digitCount(8791)}`);
