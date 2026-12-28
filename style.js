@@ -2419,5 +2419,6 @@ if (tubmi) {
 function triangle(a) {
   let S = (Math.sqrt(3)/ 4) * (a ** 2);
   let P = 3 * a;
+  console.log(`Yuzasi = ${S} Perimetri = ${P}`);
 }
- triangle(a)
+ triangle(6)
