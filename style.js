@@ -2350,7 +2350,7 @@ for(let i = 1; i <= n; i++){
 // console.log(palindrommi); // true yoki false
 
 // 10 masala
-let n = 13;
+/*let n = 13;
 let tubmi = true; 
 let i = 2;       
 
@@ -2366,4 +2366,41 @@ if (tubmi) {
   console.log("Tub son");
 } else {
   console.log("Tub son emas");
-}
+}*/
+
+// 1- usul
+// let mevalar = ["banan", "olma", "shaftoli", "o'rik", "nok"];
+// mevalar[2] ="qulpnoy";
+// delete mevalar[2];
+// console.log(mevalar);
+
+
+// let ism =[];
+// ism[8] = "Sultonali"
+// console.log(ism);
+
+// let rang = Array("OQ", "QIZIL", "YASHIL");
+// let[a, b, c ] = rang;
+
+// console.log(a , b, c);
+
+// let a = [2, 3, 4, 5,];
+// let b = [10, 40, 50, 60,];
+// let c = a + b;
+// //let natija = [...a, ...b];
+// let natija = a.concat(b)
+// console.log(natija);
+
+
+// let sonlar = [2, 3, 4, 5, 6, 9, 7, 8];
+// console.log(sonlar.at(2)); indexni chiqarish
+// console.log(sonlar.toString());  stringga aylantirish
+// console.log(sonlar.join());  stringga aylantirish
+// sonlar.push(12) oxiriga qo'shish
+// sonlar.pop()  oxiridan olish
+// sonlar.unshift("Sultonali"); boshiga qoshish
+// sonlar.shift() boshidan ayiradi
+// console.log(sonlar);
+
+
+
