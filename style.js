@@ -2474,6 +2474,7 @@ if (tubmi) {
 
 //Func7
 function  timeToHMS(T){
-
+ let H = Math.floor(T / 3600);
+ let M = Math.floor((T % 3600) / 60);
 }
 console.log(timeToHMS(400));
