@@ -2412,7 +2412,7 @@ if (tubmi) {
 function rectangle(a, b){
   let S = a * b;
   let P = 2 * (a + b);
-  console.log(S, P);
+  console.log(`Yuzasi = ${S} Perimetri = ${P}`);
 }
 rectangle(6, 9);
 
