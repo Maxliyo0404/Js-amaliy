@@ -2459,3 +2459,5 @@ if (tubmi) {
 //   return count;
 // }
 // console.log(`Raqamlar soni = ${digitCount(8791)}`);
+
+// // Func6
