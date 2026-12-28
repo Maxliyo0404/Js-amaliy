@@ -2500,6 +2500,6 @@ if (tubmi) {
   return timeToHMS(totals);
  }
 incTime(0, 6, 40) => 00:06:41
-incTime(0, 6, 59) => 00:07:00
+incTime(0, 6, 59) 
 incTime(1, 59, 59) 
 incTime(23, 59, 59) 
