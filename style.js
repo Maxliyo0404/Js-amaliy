@@ -2426,5 +2426,13 @@ if (tubmi) {
 
 // Func3
 function  sum(n) {
+  let a = 0
+  for(let i = 1; i <= n; i++){
+  a += i;
+  console.log(i);
   
+  }
+  return a;
 }
+console.log(sum(10));
+
