@@ -2412,8 +2412,8 @@ if (tubmi) {
 function rectangle(a, b){
   let S = a * b;
   let P = 2 * (a + b);
-  return(S, P);
+  console.log(S, P);
 }
-console.log( rectangle(6, 9));
+rectangle(6, 9);
 
 
