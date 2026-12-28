@@ -2451,11 +2451,11 @@ if (tubmi) {
 
 // Func5
 function digitCount(k){
-  let count = 0
-  if (k > 0) {
-    let 
-  } else {
-    
-  }
+  let count = 0;
+  while(k > 0) {
+    k = Math.floor(k / 10); 
+    count++;
+  } 
+  return count;
 }
 console.log(digitCount(8791));
