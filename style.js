@@ -2485,7 +2485,7 @@ if (tubmi) {
 // console.log(timeToHMS(400));
 
 //Func8
- function  timeToHMS(T){
+ /*function  timeToHMS(T){
   let H = Math.floor(T / 3600);
   let M = Math.floor((T % 3600) / 60);
   let S = T % 60;
@@ -2502,5 +2502,5 @@ if (tubmi) {
 console.log(incTime(0, 6, 40));
 console.log(incTime(0, 6, 59));
 console.log(incTime(1, 59, 59));
-console.log(incTime(23, 59, 59));
+console.log(incTime(23, 59, 59));*/
 
