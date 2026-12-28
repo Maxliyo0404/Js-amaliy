@@ -2403,4 +2403,15 @@ if (tubmi) {
 // console.log(sonlar);
 
 
+//  QY - qiymat qaytaruvchi
+//QYM - qiymat qaytarmaydigan
+
+//﻿DARSDA KO’RILISHI KERAK BO’LGAN MASALALAR
+
+// Func1
+function rectangle(a, b){
+  let 
+}
+console.log( rectangle(6, 9));
+
 
