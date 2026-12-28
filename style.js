@@ -2436,3 +2436,9 @@ if (tubmi) {
 // }
 // console.log(sum(10));
 
+// Func4
+function  isSquare (k) {
+  let 
+}
+isSquare(10) 
+isSquare(25)
