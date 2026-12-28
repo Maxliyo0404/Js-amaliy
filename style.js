@@ -2425,14 +2425,14 @@ if (tubmi) {
 //  triangle(6)
 
 // Func3
-function  sum(n) {
-  let a = 0
-  for(let i = 1; i <= n; i++){
-  a += i;
-  console.log(i);
+// function  sum(n) {
+//   let a = 0
+//   for(let i = 1; i <= n; i++){
+//   a += i;
+//   console.log(i);
   
-  }
-  return a;
-}
-console.log(sum(10));
+//   }
+//   return a;
+// }
+// console.log(sum(10));
 
