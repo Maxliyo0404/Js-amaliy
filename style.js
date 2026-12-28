@@ -2472,3 +2472,8 @@ if (tubmi) {
 // }
 // console.log(`Rqamlar yig'indisi ${getDigitSum(456)}`);
 
+//Func7
+function  timeToHMS(T){
+
+}
+console.log(timeToHMS(400));
