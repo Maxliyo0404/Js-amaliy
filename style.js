@@ -2461,3 +2461,7 @@ if (tubmi) {
 // console.log(`Raqamlar soni = ${digitCount(8791)}`);
 
 // // Func6
+function getDigitSum(n){
+
+}
+console.log(`Rqamlar yig;indisi ${getDigitSum(456)}`);
