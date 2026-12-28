@@ -2417,7 +2417,7 @@ if (tubmi) {
 // rectangle(6, 9);
 
 function triangle(a) {
-  let S = (Math.sqrt(3)/ 4) * (a ** 2)
+  let S = (Math.sqrt(3)/ 4) * (a ** 2);
   let P = 3 * a;
 }
  triangle(a)
