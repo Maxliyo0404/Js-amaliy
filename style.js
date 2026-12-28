@@ -2494,4 +2494,8 @@ if (tubmi) {
   let TT = String(S).padStart(2, "0");
   return`${HH}:${MM}:${TT}`
  }
- console.log(timeToHMS(400));
+ function incTime(H, M, S){
+  let  totals = H * 3600 + M *60 + S;
+  totals = (totals + 1) % 86400;
+  return timeToHMS(totals);
+ }
