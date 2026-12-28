@@ -2462,6 +2462,11 @@ if (tubmi) {
 
 // // Func6
 function getDigitSum(n){
-
+let sum = 0;
+while ( n > 0) {
+  let  last = n % 10;
+  n = Math.floor(n / 10)
+}
+return sum;
 }
 console.log(`Rqamlar yig;indisi ${getDigitSum(456)}`);
