@@ -2447,3 +2447,10 @@ if (tubmi) {
 // }
 // console.log(isSquare(10)); 
 // console.log(isSquare(25));
+
+
+// Func5
+function digitCount(k){
+  
+}
+console.log(digitCount(8791));
