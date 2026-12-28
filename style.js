@@ -2438,7 +2438,12 @@ if (tubmi) {
 
 // Func4
 function  isSquare (k) {
-  let 
+ if (k > 0) {
+  let ildiz = Math.sqrt(k);
+  return ildiz % 1 === 0
+ } else {
+  return false
+ }
 }
 isSquare(10) 
 isSquare(25)
