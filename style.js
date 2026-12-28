@@ -2416,9 +2416,12 @@ if (tubmi) {
 // }
 // rectangle(6, 9);
 
+// Func2
 // function triangle(a) {
 //   let S = ((Math.sqrt(3)/ 4) * (a ** 2)).toFixed(2);
 //   let P = 3 * a;
 //   console.log(`Yuzasi = ${S} \n Perimetri = ${P}`);
 // }
 //  triangle(6)
+
+// Func3
