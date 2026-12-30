@@ -2504,3 +2504,68 @@ console.log(incTime(0, 6, 59));
 console.log(incTime(1, 59, 59));
 console.log(incTime(23, 59, 59));*/
 
+
+// let ranglar = ["oq", "qizil", "yashil", "ko'k"];
+// let [a, b, c, d] =ranglar;
+// console.log(c, a, b, d);
+
+// // spread operatori 2 ga bolinadi
+// let a = [5, 6, 7, 8, 9];
+// let b = [1, 2, 3, 4,];
+// // let natija = [...b, ...a];// 3 ta nuqtali
+// let natija = b.concat(a); // concat
+// console.log(natija);
+
+
+// let son = [1, 2, 3, 4, 5];
+// let natija = son.reverse();// teskari
+// let result = son.toReversed()// o'rniga qaytarish
+// // console.log(natija);
+// console.log(result);
+
+
+// let sonlar   = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+// // sonlar.fill("ali", "vali" , 2, 8)  fill qo'shadi va qirqadi
+//  let arr = sonlar.splice(3, 6,  "sultonali", "ali"); slice ham qirqadi ham qoshadi
+
+//  console.log(arr);
+// console.log(sonlar);
+
+
+// let sonlar   = [1, 2, 3,"ali", "ava" ,4, 5, 6, 7, 8, 9];
+// let arr = sonlar.slice(5, 9);// qirqib berish
+// console.log(arr);
+
+// let sonlar   = [1, 2, 3,"ali", "ava" ,4, 5, 6, 7, 8, 9];
+// let arr = sonlar.includes("alic");// bormi yo'mi chiqarib beradi natija true va false
+// console.log(arr);
+
+
+// let sonlar   = [1, 2, 3,"ali", 2 ,4, 5, 2, 1, 8, 9];
+// let newArrs = sonlar.indexOf(2);  // boshidan hisoblaydi
+// let newArr = sonlar.lastIndexOf(2); // oxiridan hisoblaydi
+// console.log(newArrs);
+// console.log(newArr);
+
+// let a = [1, 2, 3, 4, 5];
+// let b = [ "Ali", true, 8, false, 9];
+// let newArr = a.concat(b, 5 , [6], "KALI"); // qo'shib beradi bir nechtasini
+// console.log(newArr);
+
+// 1-masala
+// function rectangle(a, b){
+//   let S = a * b;
+//   let P = 2 * (a + b);
+//    console.log(` Yuzasi = ${S} \n Primetri = ${P}`);
+   
+// }
+//  rectangle (6, 9);
+
+// 2-masala
+function triangle(a){
+  let S = ((Math.sqrt(3) /4) * (a ** 2)).toFixed(2);
+  let P = 3 * a;
+  console.log(`Yuzasi = ${S} \n Premetri = ${P}`);
+  
+}
+triangle(6)
